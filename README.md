@@ -2,7 +2,9 @@
 
 > **Portfolio:** [https://jamal-sareea25.github.io/protofile/](https://jamal-sareea25.github.io/protofile/)
 
-Welcome to my personal portfolio. I am **Jamal Sareea**, a full-stack developer with **1+ year of experience** building web and mobile applications with Next.js, Laravel, PostgreSQL, and Flutter. I also work on **Odoo 19** as a technical manager, customizing the system and its modules. I am still learning and improving through real projects that I am actively developing.
+Welcome to my personal portfolio. The site is fully bilingual — use the **العربية / English** toggle in the header to switch between Arabic (RTL) and English; your choice is remembered.
+
+أهلاً بك في محفظتي الشخصية. الموقع يدعم العربية والإنجليزية بالكامل — استخدم زر **العربية / English** في الأعلى للتبديل بين اللغتين، وسيُحفظ اختيارك. I am **Jamal Sareea**, a full-stack developer with **1+ year of experience** building web and mobile applications with Next.js, Laravel, PostgreSQL, and Flutter. I also work on **Odoo 19** as a technical manager, customizing the system and its modules. I am still learning and improving through real projects that I am actively developing.
 
 ---
 

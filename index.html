@@ -2,6 +2,9 @@
 <html lang="en" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
+    <script>
+        (function(){try{var l=localStorage.getItem('jamal_portfolio_lang')||((navigator.language||'').toLowerCase().indexOf('ar')===0?'ar':'en');document.documentElement.lang=l;document.documentElement.dir=(l==='ar'?'rtl':'ltr');}catch(e){}})();
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jamal Sareea | Full-Stack Developer</title>
     <meta name="description" content="Personal portfolio of Jamal Sareea, a full-stack developer with 1+ year of experience building web and mobile projects with Next.js, Laravel, PostgreSQL, and Flutter. His real projects are currently in development and continuous improvement.">
@@ -208,6 +211,30 @@
         ::-webkit-scrollbar-thumb:hover {
             background: #4f46e5;
         }
+
+        /* Arabic / RTL support */
+        html[dir="rtl"] body, html[dir="rtl"] *:not(.font-code):not(.fa):not(.fas):not(.fab):not(i) {
+            font-family: 'Cairo', 'Inter', sans-serif;
+        }
+        html[dir="rtl"] h1, html[dir="rtl"] h2, html[dir="rtl"] h3, html[dir="rtl"] h4, html[dir="rtl"] .font-heading {
+            font-family: 'Cairo', sans-serif;
+            letter-spacing: 0;
+        }
+        html[dir="rtl"] .uppercase { letter-spacing: 0; }
+        html[dir="rtl"] .tracking-widest, html[dir="rtl"] .tracking-wider, html[dir="rtl"] .tracking-tight { letter-spacing: 0; }
+        html[dir="rtl"] pre, html[dir="rtl"] code, html[dir="rtl"] .font-code { direction: ltr; text-align: left; }
+        html[dir="rtl"] .space-x-7 > :not([hidden]) ~ :not([hidden]) { margin-left: 0; margin-right: 1.75rem; }
+        html[dir="rtl"] .ml-14 { margin-left: 0; margin-right: 3.5rem; }
+        html[dir="rtl"] .-left-14 { left: auto; right: -3.5rem; }
+        html[dir="rtl"] .left-6 { left: auto; right: 1.5rem; }
+        html[dir="rtl"] .right-3 { right: auto; left: 0.75rem; }
+        html[dir="rtl"] .left-3 { left: auto; right: 0.75rem; }
+        html[dir="rtl"] #back-to-top { right: auto; left: 1.5rem; }
+        html[dir="rtl"] .md\:text-left { text-align: right; }
+        html[dir="rtl"] .md\:text-right { text-align: left; }
+        html[dir="rtl"] .fa-arrow-right { transform: scaleX(-1); }
+        html[dir="rtl"] input[type="email"], html[dir="rtl"] a[href^="mailto:"], html[dir="rtl"] a[href^="tel:"] { direction: ltr; unicode-bidi: embed; }
+        .lang-toggle { font-family: 'Cairo', sans-serif; }
     </style>
 </head>
 <body class="bg-grid-pattern text-slate-800 dark:text-slate-100 transition-colors duration-300 selection:bg-indigo-500 selection:text-white">
@@ -242,6 +269,7 @@
                     <a href="#experience" class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary-light transition-colors">Experience</a>
                     <a href="#contact" class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary-light transition-colors">Contact</a>
                     
+                    <button class="lang-toggle px-3 py-1.5 rounded-xl text-sm font-bold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-all border border-slate-200 dark:border-slate-700" aria-label="Switch language / تبديل اللغة"><span class="lang-toggle-label">العربية</span></button>
                     <!-- Theme Toggle -->
                     <button id="theme-toggle" aria-label="Toggle Dark/Light Mode" class="p-2 rounded-xl text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-all border border-transparent hover:border-slate-200 dark:hover:border-slate-700">
                         <i class="fas fa-moon text-base dark:hidden"></i>
@@ -251,6 +279,7 @@
                 
                 <!-- Mobile Actions -->
                 <div class="flex items-center gap-2 md:hidden">
+                    <button class="lang-toggle px-2.5 py-1.5 rounded-lg text-sm font-bold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition border border-slate-200 dark:border-slate-700" aria-label="Switch language / تبديل اللغة"><span class="lang-toggle-label">العربية</span></button>
                     <button id="mobile-theme-toggle" aria-label="Toggle theme on mobile" class="p-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
                         <i class="fas fa-moon text-base dark:hidden"></i>
                         <i class="fas fa-sun text-base hidden dark:block text-amber-400"></i>
@@ -306,7 +335,7 @@
                         <span class="gradient-text block mt-1">Learning Clean Code Along the Way</span>
                     </h1>
                     
-                    <p class="text-lg sm:text-xl text-slate-600 dark:text-slate-300 max-w-2xl font-normal leading-relaxed">
+                    <p data-i18n-html="heroIntro" class="text-lg sm:text-xl text-slate-600 dark:text-slate-300 max-w-2xl font-normal leading-relaxed">
                         I am <strong class="text-slate-900 dark:text-white font-semibold">Jamal Sareea</strong>, a Full-Stack Developer with 1+ year of experience building web and mobile applications with 
                         <span class="text-primary dark:text-primary-light font-semibold">Next.js</span>, 
                         <span class="text-primary dark:text-primary-light font-semibold">Laravel</span>, 
@@ -462,7 +491,7 @@
                     <p class="text-slate-600 dark:text-slate-300 leading-relaxed mb-4">
                         I am a full-stack developer with 1+ year of experience. I enjoy building web and mobile applications, and I try to write clear, organized code that is easy to understand and improve over time.
                     </p>
-                    <p class="text-slate-600 dark:text-slate-300 leading-relaxed mb-6">
+                    <p data-i18n-html="aboutProjects" class="text-slate-600 dark:text-slate-300 leading-relaxed mb-6">
                         I am currently working on real projects including <strong class="text-primary dark:text-primary-light font-arabic">رخصة عقار</strong> (Rokhsa Aqar), LaraFix, a laundry management system, and Khadah Edu. These projects are still in development, and through them I am learning Clean Architecture, SOLID principles, and better development practices. I also work on <strong>Odoo</strong> as a technical manager, customizing the system and its modules to fit business needs.
                     </p>
                     
@@ -1067,7 +1096,7 @@
                             <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
                             In development
                         </span>
-                        <span class="font-arabic font-semibold text-slate-400">قيد التطوير</span>
+                        <span class="font-arabic font-semibold text-slate-400">In Development</span>
                     </div>
                 </div>
 
@@ -1099,7 +1128,7 @@
                             <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
                             In development
                         </span>
-                        <span class="font-arabic font-semibold text-slate-400">قيد التطوير</span>
+                        <span class="font-arabic font-semibold text-slate-400">In Development</span>
                     </div>
                 </div>
 
@@ -1201,7 +1230,7 @@
                             <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
                             Planned
                         </span>
-                        <span class="font-arabic font-semibold text-primary dark:text-primary-light">مخطط لها</span>
+                        <span class="font-arabic font-semibold text-primary dark:text-primary-light">Coming Soon</span>
                     </div>
                 </div>
 
@@ -1247,7 +1276,7 @@
                             <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
                             Planned
                         </span>
-                        <span class="font-arabic font-semibold text-secondary dark:text-secondary-light">مخطط لها</span>
+                        <span class="font-arabic font-semibold text-secondary dark:text-secondary-light">Coming Soon</span>
                     </div>
                 </div>
 
@@ -1293,7 +1322,7 @@
                             <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
                             Planned
                         </span>
-                        <span class="font-arabic font-semibold text-emerald-500">مخطط لها</span>
+                        <span class="font-arabic font-semibold text-emerald-500">Coming Soon</span>
                     </div>
                 </div>
 
@@ -1339,7 +1368,7 @@
                             <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
                             Planned
                         </span>
-                        <span class="font-arabic font-semibold text-amber-500">مخطط لها</span>
+                        <span class="font-arabic font-semibold text-amber-500">Coming Soon</span>
                     </div>
                 </div>
 
@@ -1385,7 +1414,7 @@
                             <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
                             Planned
                         </span>
-                        <span class="font-arabic font-semibold text-purple-500">مخطط لها</span>
+                        <span class="font-arabic font-semibold text-purple-500">Coming Soon</span>
                     </div>
                 </div>
 
@@ -1431,7 +1460,7 @@
                             <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
                             Planned
                         </span>
-                        <span class="font-arabic font-semibold text-cyan-500">مخطط لها</span>
+                        <span class="font-arabic font-semibold text-cyan-500">Coming Soon</span>
                     </div>
                 </div>
 
@@ -1502,7 +1531,7 @@
                             </span>
                         </div>
                         <h4 class="text-sm font-semibold text-slate-600 dark:text-slate-400 mb-3">Building Real Projects (1+ Year of Experience)</h4>
-                        <p class="text-slate-600 dark:text-slate-300 text-sm leading-relaxed mb-4">
+                        <p data-i18n-html="expProjects" class="text-slate-600 dark:text-slate-300 text-sm leading-relaxed mb-4">
                             For the past year and more, I have been building and improving real projects:
                             <strong>رخصة عقار (Rokhsa Aqar)</strong>, LaraFix, a laundry management system, and Khadah Edu.
                             They are still in development, and each one teaches me something new about building web and mobile applications.
@@ -1811,16 +1840,94 @@
             contactForm.addEventListener('submit', (e) => {
                 e.preventDefault();
                 formStatus.className = 'mt-4 p-3 rounded-xl text-center text-xs font-semibold bg-indigo-50 dark:bg-indigo-950 text-primary dark:text-primary-light border border-indigo-200 dark:border-indigo-800';
-                formStatus.textContent = 'Processing your inquiry...';
+                formStatus.textContent = window.__portfolioLang === 'ar' ? 'جارٍ معالجة رسالتك...' : 'Processing your inquiry...';
                 formStatus.classList.remove('hidden');
 
                 setTimeout(() => {
                     formStatus.className = 'mt-4 p-3 rounded-xl text-center text-xs font-semibold bg-emerald-50 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-800';
-                    formStatus.innerHTML = '<i class="fas fa-check-circle mr-1.5"></i> Thank you! Your message has been received. I will reply to you shortly.';
+                    formStatus.innerHTML = '<i class="fas fa-check-circle"></i> ' + (window.__portfolioLang === 'ar' ? 'شكراً لك! تم استلام رسالتك وسأرد عليك قريباً.' : 'Thank you! Your message has been received. I will reply to you shortly.');
                     contactForm.reset();
                 }, 1000);
             });
         }
+    </script>
+
+    <script>
+        // ===== Arabic / English language support =====
+        (function () {
+            var AR = {"Jamal Sareea | Full-Stack Developer": "جمال سريع | مطور ويب متكامل", "Full-Stack Developer": "مطور ويب متكامل", "About": "من أنا", "Skills": "المهارات", "Architecture": "المعمارية", "Projects": "المشاريع", "Experience": "الخبرة", "Contact": "تواصل", "About Me": "نبذة عني", "Technical Skills": "المهارات التقنية", "Architecture & Clean Code": "المعمارية والكود النظيف", "Work Experience": "الخبرة العملية", "View GitHub": "عرض GitHub", "Open to Junior / Full-Stack Developer Opportunities": "متاح لفرص مطور مبتدئ / مطور ويب متكامل", "Building Web & Mobile Apps,": "أبني تطبيقات الويب والجوال،", "Learning Clean Code Along the Way": "وأتعلم الكود النظيف في الطريق", "Clean Architecture": "المعمارية النظيفة", "SOLID Principles": "مبادئ SOLID", "JWT & OTP Auth": "مصادقة JWT وOTP", "Odoo 19 Customization": "تخصيص Odoo 19", "Explore Projects": "استكشف المشاريع", "Connect:": "تواصل:", "// A simple example of how I like to organize code": "// A simple example of how I like to organize code", "Learning Clean Architecture & SOLID": "أتعلم المعمارية النظيفة ومبادئ SOLID", "Years Development Experience": "سنوات خبرة في التطوير", "Real Projects in Development": "مشاريع حقيقية قيد التطوير", "Full-Stack": "تطوير متكامل", "Web & Mobile Development": "تطوير الويب والجوال", "Always": "دائماً", "Learning & Improving": "أتعلم وأتحسن", "Profile": "الملف الشخصي", "Full-Stack Developer, Still Learning and Growing": "مطور ويب متكامل، ما زلت أتعلم وأتطور", "I am a full-stack developer with 1+ year of experience. I enjoy building web and mobile applications, and I try to write clear, organized code that is easy to understand and improve over time.": "أنا مطور ويب متكامل بخبرة أكثر من سنة. أستمتع ببناء تطبيقات الويب والجوال، وأحرص على كتابة كود واضح ومنظم يسهل فهمه وتحسينه مع الوقت.", "Clean Architecture & SOLID": "المعمارية النظيفة ومبادئ SOLID", "Modular isolation of business rules from UI and database frameworks.": "عزل قواعد العمل في وحدات مستقلة عن واجهة المستخدم وأطر قواعد البيانات.", "Authentication & Security": "المصادقة والأمان", "Working with JWT, Laravel Sanctum, roles and permissions, and OTP verification.": "العمل مع JWT وLaravel Sanctum والأدوار والصلاحيات والتحقق عبر OTP.", "Databases": "قواعد البيانات", "Designing PostgreSQL and MySQL tables, relationships, and queries.": "تصميم جداول وعلاقات واستعلامات PostgreSQL وMySQL.", "Cross-Platform UX": "تجربة استخدام متعددة المنصات", "Modern responsive interfaces with Next.js, Tailwind, and Flutter.": "واجهات حديثة متجاوبة باستخدام Next.js وTailwind وFlutter.", "Web Development": "تطوير الويب", "Full-stack engineering with Next.js, React, Tailwind CSS, TypeScript & state engines.": "تطوير متكامل باستخدام Next.js وReact وTailwind CSS وTypeScript ومحركات إدارة الحالة.", "Backend & APIs": "الخلفية وواجهات API", "REST APIs using Laravel, PHP 8+, PostgreSQL, and Redis.": "واجهات REST API باستخدام Laravel وPHP 8+ وPostgreSQL وRedis.", "Mobile Engineering": "تطوير الجوال", "Cross-platform apps built with Flutter, Dart, MVVM and native Android integrations.": "تطبيقات متعددة المنصات باستخدام Flutter وDart ونمط MVVM وتكاملات أندرويد الأصلية.", "Code Organization": "تنظيم الكود", "Organizing code into clear layers, modeling databases, and handling authentication.": "تنظيم الكود في طبقات واضحة، ونمذجة قواعد البيانات، ومعالجة المصادقة.", "Core Competencies": "الكفاءات الأساسية", "Technical Stack & Specializations": "التقنيات والتخصصات", "Technologies I use in my projects and continue to learn and improve with.": "تقنيات أستخدمها في مشاريعي وأواصل التعلم والتحسن فيها.", "Frontend Ecosystem": "بيئة الواجهات الأمامية", "Modern Web & Responsive UI": "ويب حديث وواجهات متجاوبة", "Responsive / RTL": "متجاوب / دعم RTL", "Next.js & React SSR/SSG": "Next.js وReact بتقنيتي SSR/SSG", "Tailwind CSS & UI Components": "Tailwind CSS ومكونات الواجهة", "Backend Engineering": "هندسة الخلفية", "APIs & Business Logic": "واجهات API ومنطق العمل", "RESTful APIs": "واجهات RESTful API", "Repository Pattern": "نمط Repository", "Service Layer": "طبقة الخدمات", "Laravel Clean Architecture": "المعمارية النظيفة في Laravel", "REST API Design & Security": "تصميم وأمان REST API", "Databases & Auth": "قواعد البيانات والمصادقة", "Data Integrity & Verification": "سلامة البيانات والتحقق", "JWT Auth": "مصادقة JWT", "OTP 2FA Verification": "التحقق الثنائي عبر OTP", "PostgreSQL & Query Optimization": "PostgreSQL وتحسين الاستعلامات", "Sanctum, JWT & OTP Auth": "مصادقة Sanctum وJWT وOTP", "Mobile Development": "تطوير الجوال", "iOS & Android Apps": "تطبيقات iOS وأندرويد", "State Management": "إدارة الحالة", "Flutter Cross-Platform": "Flutter متعدد المنصات", "Native Android Integrations": "تكاملات أندرويد الأصلية", "Architecture Principles": "مبادئ المعمارية", "Dependency Injection": "حقن التبعيات", "DDD Concepts": "مفاهيم DDD", "SOLID Principles Application": "تطبيق مبادئ SOLID", "Clean Architecture Layering": "طبقات المعمارية النظيفة", "DevOps & Workflow": "DevOps وسير العمل", "Deployment & Collaboration": "النشر والتعاون", "CI/CD Actions": "إجراءات CI/CD", "TDD / Unit Tests": "اختبارات الوحدة / TDD", "Git Workflows & Branching": "سير عمل Git والتفريع", "Cloud Deployment (Vercel, VPS)": "النشر السحابي (Vercel وVPS)", "System & Module Customization": "تخصيص النظام والموديولات", "Module Customization": "تخصيص الموديولات", "Business Workflows": "سير عمل الأعمال", "Technical Management": "الإدارة التقنية", "I work on Odoo 19 as a technical manager. With a colleague, I customized the system for an automotive workshop and vehicle inspection & maintenance facility, adapting modules and workflows to match its business needs.": "أعمل على Odoo 19 كمدير تقني. ومع أحد الزملاء، خصصنا النظام لورشة ومختبر فحص وصيانة سيارات، بتكييف الموديولات وسير العمل بما يناسب احتياجات المنشأة.", "What I Am Learning": "ما أتعلمه حالياً", "Clean Architecture & SOLID Principles": "المعمارية النظيفة ومبادئ SOLID", "Building maintainable software by decoupling business rules from external libraries, user interfaces, and database drivers.": "بناء برمجيات قابلة للصيانة بفصل قواعد العمل عن المكتبات الخارجية وواجهات المستخدم ومحركات قواعد البيانات.", "Concepts I am learning and applying gradually in my projects to keep code organized.": "مفاهيم أتعلمها وأطبقها تدريجياً في مشاريعي للحفاظ على تنظيم الكود.", "Entities & Domain:": "الكيانات والنطاق:", "Pure business rules without framework coupling.": "قواعد عمل خالصة دون ارتباط بأي إطار عمل.", "Use Cases:": "حالات الاستخدام:", "Application-specific orchestrations and commands.": "تنسيقات وأوامر خاصة بالتطبيق.", "Interface Adapters:": "محولات الواجهة:", "Repositories, DTOs, and API controllers.": "المستودعات وكائنات نقل البيانات ومتحكمات API.", "Frameworks & Drivers:": "الأطر والمحركات:", "Web (Next.js), DB (PostgreSQL), External OTP APIs.": "الويب (Next.js)، قاعدة البيانات (PostgreSQL)، واجهات OTP الخارجية.", "Learning goal: clearer, more maintainable code": "هدف التعلم: كود أوضح وأسهل في الصيانة", "Design principles I am learning to apply in Laravel and TypeScript code.": "مبادئ تصميم أتعلم تطبيقها في كود Laravel وTypeScript.", "Single Responsibility:": "المسؤولية الواحدة:", "Each service handles one discrete task.": "كل خدمة تتولى مهمة واحدة محددة.", "Open/Closed:": "المفتوح/المغلق:", "Extensible modules via strategies and decorators.": "وحدات قابلة للتوسع عبر الاستراتيجيات والمزخرفات.", "Liskov Substitution:": "استبدال ليسكوف:", "Interchangeable repository implementations.": "تطبيقات مستودعات قابلة للتبادل.", "Interface Segregation:": "فصل الواجهات:", "Compact, focused contracts for clients.": "عقود صغيرة ومركزة للعملاء.", "Dependency Inversion:": "عكس التبعية:", "Code depends on abstractions, not concretions.": "الكود يعتمد على التجريدات لا على التطبيقات المحددة.", "Learning goal: maintainable code": "هدف التعلم: كود قابل للصيانة", "MVC & MVVM Patterns": "أنماط MVC وMVVM", "Patterns I use to organize web controllers and mobile app state.": "أنماط أستخدمها لتنظيم متحكمات الويب وحالة تطبيقات الجوال.", "MVC:": "MVC:", "Streamlined HTTP request lifecycle, routing, and controller validation.": "دورة حياة طلب HTTP مبسطة، والتوجيه، والتحقق في المتحكم.", "MVVM:": "MVVM:", "Reactive two-way bindings for Flutter, Kotlin, and React view states.": "روابط تفاعلية ثنائية الاتجاه لحالات عرض Flutter وKotlin وReact.", "State Isolation:": "عزل الحالة:", "UI re-renders only on immutable state transitions.": "الواجهة تُعاد إعادة رسمها فقط عند انتقالات حالة ثابتة.", "Mockability:": "قابلية المحاكاة:", "Enables fast unit testing without launching emulator or browser.": "يتيح اختبارات وحدة سريعة دون تشغيل محاكي أو متصفح.", "Used for: Flutter Mobile & Web Interfaces": "يُستخدم في: واجهات Flutter للجوال والويب", "My Work": "أعمالي", "Real projects I am building and improving. They are not finished products yet — each one is still in development.": "مشاريع حقيقية أبنيها وأحسّنها. ليست منتجات مكتملة بعد، فكل واحد منها ما زال قيد التطوير.", "A real-estate building permits platform that I am building and improving. It is a real project still in development, not a finished product.": "منصة لرخص البناء العقارية أبنيها وأحسّنها. مشروع حقيقي ما زال قيد التطوير، وليس منتجاً مكتملاً.", "In development": "قيد التطوير", "In Development": "قيد التطوير", "View project": "عرض المشروع", "A software project currently in development and continuous improvement.": "مشروع برمجي قيد التطوير والتحسين المستمر حالياً.", "A system for managing laundry operations, such as organizing orders and customers. Still in development and being improved.": "نظام لإدارة عمليات المغسلة، مثل تنظيم الطلبات والعملاء. ما زال قيد التطوير والتحسين.", "A website to help university students and support web development skills. Currently being improved.": "موقع لمساعدة طلاب الجامعة ودعم مهارات تطوير الويب. يجري تحسينه حالياً.", "Web": "ويب", "Project Ideas — Coming Soon": "أفكار مشاريع — قريباً", "Ideas I plan to build next; not completed projects yet.": "أفكار أخطط لبنائها لاحقاً؛ ليست مشاريع مكتملة بعد.", "Smart Real Estate MLS & Valuation": "منصة التقييم العقاري الذكي", "Intelligent valuation engine with comparative market analysis (CMA), geospatial zoning indexes, and automated appraisal reports.": "محرك تقييم ذكي مع تحليل مقارن للسوق (CMA) ومؤشرات تقسيم جغرافية وتقارير تثمين آلية.", "Real Estate MLS": "التقييم العقاري", "Clean Arch": "معمارية نظيفة", "Planned": "مخطط لها", "Coming Soon": "قريباً", "Multi-Tenant Cloud ERP & Billing": "نظام إدارة المؤسسات المتكامل (ERP)", "Microservices architecture supporting tenant isolation, automated invoicing, warehouse inventory synchronization, and audit logging.": "معمارية خدمات مصغرة تدعم عزل المستأجرين والفوترة الآلية ومزامنة مخزون المستودعات وسجلات التدقيق.", "Multi-Tenant SaaS": "نظام متعدد المستأجرين", "Telehealth & Clinic Management": "تطبيق الرعاية الطبية وحجز المواعيد", "Cross-platform mobile healthcare app with doctor scheduling, encrypted electronic medical records (EMR), and instant notifications.": "تطبيق رعاية صحية للجوال متعدد المنصات مع جدولة الأطباء وسجلات طبية إلكترونية مشفرة وإشعارات فورية.", "Telehealth Mobile": "الرعاية الطبية عن بُعد", "Fleet & Smart Logistics Engine": "منصة التتبع اللوجستي وإدارة الأساطيل", "High-throughput real-time telemetry streaming, geo-fencing route optimization, and driver performance telemetry dashboards.": "بث بيانات فوري عالي الإنتاجية، وتحسين المسارات بالسياج الجغرافي، ولوحات متابعة أداء السائقين.", "Real-Time Tracking": "التتبع الفوري", "Leaflet Maps": "خرائط Leaflet", "FinTech Digital Wallet & Gateway": "المحفظة الرقمية وبوابة المدفوعات", "Double-entry ledger core, idempotent API endpoints, cryptographic payment validation, and multi-currency exchange.": "نواة دفتر أستاذ مزدوج القيد، ونقاط API آمنة التكرار، وتحقق مشفر من المدفوعات، وصرف متعدد العملات.", "FinTech Platform": "منصة تقنية مالية", "Smart Legal & Permit Document OCR": "بوابة التحليل الذكي للوثائق والعقود", "Automated architectural blueprint OCR and deed verification engine designed to complement digital licensing platforms.": "محرك آلي للتعرف الضوئي على المخططات المعمارية والتحقق من الصكوك، مصمم ليكمل منصات الترخيص الرقمية.", "AI Document Audit": "تحليل الوثائق بالذكاء الاصطناعي", "Python AI API": "واجهة ذكاء اصطناعي بايثون", "OCR Vision": "رؤية OCR", "My Experience So Far": "خبرتي حتى الآن", "I have 1+ year of development experience, spent building real projects and learning by doing.": "لدي خبرة تطوير تزيد عن سنة، قضيتها في بناء مشاريع حقيقية والتعلم بالممارسة.", "Technical Manager — Odoo 19": "مدير تقني — Odoo 19", "Present": "حالياً", "Odoo System & Module Customization": "تخصيص نظام وموديولات Odoo", "I work on the Odoo 19 system as a technical manager. Together with a colleague, I customized the system for an automotive workshop and vehicle inspection & maintenance facility, adapting modules and workflows so the system fits the way the business actually operates.": "أعمل على نظام Odoo 19 كمدير تقني. ومع أحد الزملاء، خصصنا النظام لورشة ومختبر فحص وصيانة سيارات، بتكييف الموديولات وسير العمل ليناسب النظام طريقة عمل المنشأة فعلياً.", "Customizing Odoo 19 modules for an automotive workshop and vehicle inspection & maintenance facility, working with a colleague.": "تخصيص موديولات Odoo 19 لورشة ومختبر فحص وصيانة سيارات، بالعمل مع أحد الزملاء.", "Technical follow-up of the system and its day-to-day needs.": "المتابعة التقنية للنظام واحتياجاته اليومية.", "Building Real Projects (1+ Year of Experience)": "بناء مشاريع حقيقية (خبرة أكثر من سنة)", "Working with Next.js, Laravel, PostgreSQL, and Flutter.": "العمل باستخدام Next.js وLaravel وPostgreSQL وFlutter.", "Learning Clean Architecture and SOLID principles and applying them gradually.": "تعلم المعمارية النظيفة ومبادئ SOLID وتطبيقها تدريجياً.", "Improving my projects step by step instead of claiming they are finished.": "تحسين مشاريعي خطوة بخطوة بدلاً من ادعاء أنها مكتملة.", "Continuous Learning": "التعلم المستمر", "Courses & Self-Study": "الدورات والدراسة الذاتية", "Alongside my projects, I keep studying to strengthen my foundations — including a Rust Programming specialization on Coursera and earlier courses related to AI tools, writing, and research.": "إلى جانب مشاريعي، أواصل الدراسة لتقوية أساسياتي، ومن ذلك تخصص برمجة Rust على Coursera ودورات سابقة متعلقة بأدوات الذكاء الاصطناعي والكتابة والبحث.", "Get In Touch": "تواصل معي", "Let's Connect": "لنتواصل", "I am open to junior / full-stack developer opportunities and collaboration. Feel free to reach out.": "أنا متاح لفرص مطور مبتدئ / مطور ويب متكامل وللتعاون. لا تتردد في التواصل.", "Send Me a Direct Message": "أرسل لي رسالة مباشرة", "Your Name": "اسمك", "Email Address": "البريد الإلكتروني", "Inquiry Type": "نوع الاستفسار", "Discussion about one of my projects": "نقاش حول أحد مشاريعي", "Collaboration": "تعاون", "Junior / Full-Stack Developer Opportunity": "فرصة مطور مبتدئ / مطور ويب متكامل", "Custom Web or Mobile Application": "تطبيق ويب أو جوال مخصص", "Other Inquiry": "استفسار آخر", "Message": "الرسالة", "Send Message": "إرسال الرسالة", "Direct Contact Information": "معلومات التواصل المباشر", "Email": "البريد الإلكتروني", "Phone / WhatsApp": "الهاتف / واتساب", "Location": "الموقع", "Sana'a, Yemen": "صنعاء، اليمن", "Connect Across Platforms": "تواصل عبر المنصات", "Open to Opportunities": "متاح للفرص", "I am looking for a junior / full-stack role where I can contribute, learn from a team, and keep growing as a developer.": "أبحث عن دور مطور مبتدئ / مطور ويب متكامل أستطيع فيه المساهمة والتعلم من فريق ومواصلة النمو كمطور.", "Full-Stack Developer — learning and building real projects": "مطور ويب متكامل — أتعلم وأبني مشاريع حقيقية", "© 2026 Jamal Sareea. All rights reserved.": "© 2026 جمال سريع. جميع الحقوق محفوظة.", "Hosted on GitHub Pages": "مستضاف على GitHub Pages", "Jamal Sareea": "جمال سريع", "Jamal": "جمال"};
+            var BOTH = {"قيد التطوير • In Development": ["In Development", "قيد التطوير"], "قريباً • Coming Soon": ["Coming Soon", "قريباً"], "رخصة عقار | Rokhsa Aqar": ["Rokhsa Aqar", "رخصة عقار"], "LaraFix | لارا فيكس": ["LaraFix", "لارا فيكس"], "Laundry Management System | نظام المغسلة": ["Laundry Management System", "نظام المغسلة"], "رخصة عقار": ["Rokhsa Aqar", "رخصة عقار"], "لارا فيكس": ["LaraFix", "لارا فيكس"], "نظام المغسلة": ["Laundry System", "نظام المغسلة"], "منصة التقييم العقاري الذكي": ["Smart Real Estate Valuation", "منصة التقييم العقاري الذكي"], "نظام إدارة المؤسسات المتكامل (ERP)": ["Integrated ERP System", "نظام إدارة المؤسسات المتكامل (ERP)"], "تطبيق الرعاية الطبية وحجز المواعيد": ["Telehealth & Appointments App", "تطبيق الرعاية الطبية وحجز المواعيد"], "منصة التتبع اللوجستي وإدارة الأساطيل": ["Logistics & Fleet Tracking", "منصة التتبع اللوجستي وإدارة الأساطيل"], "المحفظة الرقمية وبوابة المدفوعات": ["Digital Wallet & Payments", "المحفظة الرقمية وبوابة المدفوعات"], "بوابة التحليل الذكي للوثائق والعقود": ["Smart Document & Contract Analysis", "بوابة التحليل الذكي للوثائق والعقود"]};
+            var HTML_I18N = {"heroIntro": {"en": "I am <strong class=\"text-slate-900 dark:text-white font-semibold\">Jamal Sareea</strong>, a Full-Stack Developer with 1+ year of experience building web and mobile applications with <span class=\"text-primary dark:text-primary-light font-semibold\">Next.js</span>, <span class=\"text-primary dark:text-primary-light font-semibold\">Laravel</span>, <span class=\"text-primary dark:text-primary-light font-semibold\">PostgreSQL</span>, and <span class=\"text-primary dark:text-primary-light font-semibold\">Flutter</span>. I am still learning and improving through real projects that I am actively developing.", "ar": "أنا <strong class=\"text-slate-900 dark:text-white font-semibold\">جمال سريع</strong>، مطور ويب متكامل بخبرة تزيد عن سنة في بناء تطبيقات الويب والجوال باستخدام <span class=\"text-primary dark:text-primary-light font-semibold\">Next.js</span> و<span class=\"text-primary dark:text-primary-light font-semibold\">Laravel</span> و<span class=\"text-primary dark:text-primary-light font-semibold\">PostgreSQL</span> و<span class=\"text-primary dark:text-primary-light font-semibold\">Flutter</span>. ما زلت أتعلم وأتحسن من خلال مشاريع حقيقية أعمل على تطويرها فعلياً."}, "aboutProjects": {"en": "I am currently working on real projects including <strong class=\"text-primary dark:text-primary-light\">Rokhsa Aqar</strong>, LaraFix, a laundry management system, and Khadah Edu. These projects are still in development, and through them I am learning Clean Architecture, SOLID principles, and better development practices. I also work on <strong>Odoo</strong> as a technical manager, customizing the system and its modules to fit business needs.", "ar": "أعمل حالياً على مشاريع حقيقية منها <strong class=\"text-primary dark:text-primary-light\">رخصة عقار</strong> ولارا فيكس ونظام إدارة مغسلة وKhadah Edu. هذه المشاريع ما زالت قيد التطوير، ومن خلالها أتعلم المعمارية النظيفة ومبادئ SOLID وممارسات تطوير أفضل. كما أعمل على <strong>Odoo</strong> كمدير تقني، حيث أخصص النظام وموديولاته بما يناسب احتياجات العمل."}, "expProjects": {"en": "For the past year and more, I have been building and improving real projects: <strong>Rokhsa Aqar</strong>, LaraFix, a laundry management system, and Khadah Edu. They are still in development, and each one teaches me something new about building web and mobile applications.", "ar": "منذ أكثر من سنة وأنا أبني وأحسّن مشاريع حقيقية: <strong>رخصة عقار</strong> ولارا فيكس ونظام إدارة مغسلة وKhadah Edu. ما زالت قيد التطوير، وكل واحد منها يعلمني شيئاً جديداً عن بناء تطبيقات الويب والجوال."}};
+            var META = {"en": {"title": "Jamal Sareea | Full-Stack Developer", "desc": "Personal portfolio of Jamal Sareea, a full-stack developer with 1+ year of experience building web and mobile projects with Next.js, Laravel, PostgreSQL, and Flutter. His real projects are currently in development and continuous improvement.", "ogdesc": "Portfolio of Jamal Sareea, a full-stack developer with 1+ year of experience. Explore his real projects currently in development and ideas planned for the future."}, "ar": {"title": "جمال سريع | مطور ويب متكامل", "desc": "المحفظة الشخصية لجمال سريع، مطور ويب متكامل بخبرة تزيد عن سنة في بناء مشاريع الويب والجوال باستخدام Next.js وLaravel وPostgreSQL وFlutter. مشاريعه الحقيقية قيد التطوير والتحسين المستمر حالياً.", "ogdesc": "محفظة جمال سريع، مطور ويب متكامل بخبرة تزيد عن سنة. استكشف مشاريعه الحقيقية قيد التطوير وأفكاره المخطط لها مستقبلاً."}};
+            var ATTRS = {"John Doe": "مثال: أحمد محمد", "Write your message here...": "اكتب رسالتك هنا...", "Toggle Dark/Light Mode": "تبديل الوضع الداكن/الفاتح", "Toggle theme on mobile": "تبديل المظهر على الجوال", "Toggle navigation menu": "فتح/إغلاق قائمة التنقل", "Scroll back to top": "العودة إلى الأعلى", "GitHub Profile": "حساب GitHub", "LinkedIn Profile": "حساب LinkedIn", "Instagram Profile": "حساب Instagram", "Email Jamal Sareea": "مراسلة جمال سريع بالبريد"};
+            var EN = {};
+            Object.keys(AR).forEach(function (k) { if (!(AR[k] in EN)) EN[AR[k]] = k; });
+            var current = document.documentElement.lang === 'ar' ? 'ar' : 'en';
+
+            function translateTextNode(node, lang) {
+                var raw = node.nodeValue;
+                var key = raw.replace(/\s+/g, ' ').trim();
+                if (!key) return;
+                var out = null;
+                if (BOTH[key]) out = BOTH[key][lang === 'ar' ? 1 : 0];
+                else {
+                    for (var bk in BOTH) {
+                        if (lang === 'ar' && BOTH[bk][0] === key) { out = BOTH[bk][1]; break; }
+                        if (lang === 'en' && BOTH[bk][1] === key) { out = BOTH[bk][0]; break; }
+                    }
+                }
+                if (out === null && lang === 'ar' && AR[key]) out = AR[key];
+                else if (out === null && lang === 'en' && EN[key]) out = EN[key];
+                if (out !== null && out !== key) {
+                    var lead = raw.match(/^\s*/)[0], tail = raw.match(/\s*$/)[0];
+                    node.nodeValue = lead + out + tail;
+                }
+            }
+
+            function apply(lang) {
+                current = lang;
+                document.documentElement.lang = lang;
+                document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+                try { localStorage.setItem('jamal_portfolio_lang', lang); } catch (e) {}
+                document.title = META[lang].title;
+                var d = document.querySelector('meta[name="description"]'); if (d) d.setAttribute('content', META[lang].desc);
+                var ogt = document.querySelector('meta[property="og:title"]'); if (ogt) ogt.setAttribute('content', META[lang].title);
+                var ogd = document.querySelector('meta[property="og:description"]'); if (ogd) ogd.setAttribute('content', META[lang].ogdesc);
+                document.querySelectorAll('[data-i18n-html]').forEach(function (el) {
+                    var v = HTML_I18N[el.getAttribute('data-i18n-html')];
+                    if (v) el.innerHTML = v[lang];
+                });
+                var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
+                    acceptNode: function (n) {
+                        var p = n.parentElement;
+                        if (!p) return NodeFilter.FILTER_REJECT;
+                        if (p.closest('script, style, pre, code, [data-i18n-html]')) return NodeFilter.FILTER_REJECT;
+                        return NodeFilter.FILTER_ACCEPT;
+                    }
+                });
+                var nodes = [];
+                while (walker.nextNode()) nodes.push(walker.currentNode);
+                nodes.forEach(function (n) { translateTextNode(n, lang); });
+                document.querySelectorAll('[placeholder], [aria-label]').forEach(function (el) {
+                    ['placeholder', 'aria-label'].forEach(function (a) {
+                        var v = el.getAttribute(a); if (!v) return;
+                        if (lang === 'ar' && ATTRS[v]) el.setAttribute(a, ATTRS[v]);
+                        else if (lang === 'en') {
+                            for (var k in ATTRS) if (ATTRS[k] === v) { el.setAttribute(a, k); break; }
+                        }
+                    });
+                });
+                document.querySelectorAll('.lang-toggle-label').forEach(function (el) {
+                    el.textContent = lang === 'ar' ? 'English' : 'العربية';
+                });
+                window.__portfolioLang = lang;
+            }
+
+            document.querySelectorAll('.lang-toggle').forEach(function (btn) {
+                btn.addEventListener('click', function () { apply(current === 'ar' ? 'en' : 'ar'); });
+            });
+            apply(current);
+        })();
     </script>
 </body>
 </html>
