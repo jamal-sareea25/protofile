@@ -3,17 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jamal Sareea | Software Engineer & Architect</title>
-    <meta name="description" content="Personal portfolio of Jamal Sareea - Software Engineer & Architect specializing in Clean Architecture, SOLID principles, Next.js, Laravel, PostgreSQL, and Flutter. Featuring 'رخصة عقار' (Rokhsa Aqar).">
-    <meta name="keywords" content="Jamal Sareea, Software Engineer, Full Stack Developer, Clean Architecture, SOLID, Next.js, Laravel, PostgreSQL, Flutter, رخصة عقار, Rokhsa Aqar, Portfolio">
+    <title>Jamal Sareea | Full-Stack Developer</title>
+    <meta name="description" content="Personal portfolio of Jamal Sareea, a full-stack developer with 1+ year of experience building web and mobile projects with Next.js, Laravel, PostgreSQL, and Flutter. His real projects are currently in development and continuous improvement.">
+    <meta name="keywords" content="Jamal Sareea, Full Stack Developer, Clean Architecture, SOLID, Next.js, Laravel, PostgreSQL, Flutter, Odoo, رخصة عقار, Rokhsa Aqar, Portfolio">
     <meta name="author" content="Jamal Sareea">
     
     <!-- Open Graph / Social Media -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://jamal-sareea25.github.io/protofile/">
-    <meta property="og:title" content="Jamal Sareea | Software Engineer & Architect">
-    <meta property="og:description" content="Explore production-ready architectures, full-stack systems, and featured project 'رخصة عقار' (Rokhsa Aqar).">
-    <meta property="og:image" content="https://rokhsa-aqar.vercel.app/images/logo.png">
+    <meta property="og:title" content="Jamal Sareea | Full-Stack Developer">
+    <meta property="og:description" content="Portfolio of Jamal Sareea, a full-stack developer with 1+ year of experience. Explore his real projects currently in development and ideas planned for the future.">
     
     <!-- Favicon (SVG code badge) -->
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%236366f1'/%3E%3Cstop offset='100%25' stop-color='%230ea5e9'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='24' fill='url(%23g)'/%3E%3Ctext x='50' y='65' font-size='48' font-family='monospace' font-weight='bold' fill='white' text-anchor='middle'%3E%7B%7D%3C/text%3E%3C/svg%3E">
@@ -186,22 +185,6 @@
             -webkit-text-fill-color: transparent;
         }
 
-        /* Featured project highlight border */
-        .featured-border {
-            position: relative;
-        }
-        .featured-border::before {
-            content: '';
-            position: absolute;
-            inset: -2px;
-            border-radius: 1.1rem;
-            padding: 2px;
-            background: linear-gradient(135deg, #4f46e5, #0ea5e9, #10b981);
-            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-            -webkit-mask-composite: xor;
-            mask-composite: exclude;
-            pointer-events: none;
-        }
 
         /* Code syntax highlights */
         .syntax-keyword { color: #f43f5e; font-weight: 600; }
@@ -229,24 +212,6 @@
 </head>
 <body class="bg-grid-pattern text-slate-800 dark:text-slate-100 transition-colors duration-300 selection:bg-indigo-500 selection:text-white">
 
-    <!-- Top Announcement Bar (Highlighting Rokhsa Aqar) -->
-    <aside aria-label="Announcement" class="bg-gradient-to-r from-indigo-700 via-primary to-sky-600 text-white text-xs sm:text-sm py-2 px-4 shadow-sm relative z-50">
-        <div class="container mx-auto flex items-center justify-between gap-2 flex-wrap">
-            <div class="flex items-center gap-2">
-                <span class="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-semibold bg-white/20 text-white animate-pulse">
-                    <span class="w-2 h-2 rounded-full bg-emerald-400 inline-block mr-1.5"></span> Live Production
-                </span>
-                <span class="font-medium">
-                    <strong class="font-bold font-arabic">رخصة عقار</strong> — Real Estate Building Permits Platform is now live!
-                </span>
-            </div>
-            <a href="https://rokhsa-aqar.vercel.app/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-semibold underline underline-offset-4 hover:text-sky-200 transition-colors">
-                <span>View Live Deployment</span>
-                <i class="fas fa-arrow-up-right-from-square text-xs ml-1"></i>
-            </a>
-        </div>
-    </aside>
-
     <!-- Header and Navigation -->
     <header class="sticky top-0 z-40 glass border-b border-slate-200/80 dark:border-slate-800/80">
         <div class="container mx-auto px-4 py-3.5">
@@ -261,7 +226,7 @@
                             Jamal<span class="text-primary dark:text-primary-light">.dev</span>
                         </span>
                         <span class="hidden sm:block text-[10px] uppercase tracking-wider text-slate-500 dark:text-slate-400 font-semibold">
-                            Software Engineer &amp; Architect
+                            Full-Stack Developer
                         </span>
                     </div>
                 </a>
@@ -273,18 +238,10 @@
                     <a href="#architecture" class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary-light transition-colors">Architecture</a>
                     <a href="#projects" class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary-light transition-colors flex items-center gap-1.5">
                         <span>Projects</span>
-                        <span class="text-[10px] px-1.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300 font-semibold">New</span>
                     </a>
                     <a href="#experience" class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary-light transition-colors">Experience</a>
                     <a href="#contact" class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary-light transition-colors">Contact</a>
                     
-                    <!-- Featured Project Quick Link Button -->
-                    <a href="https://rokhsa-aqar.vercel.app/" target="_blank" rel="noopener noreferrer" class="px-3.5 py-1.5 rounded-lg bg-indigo-50 dark:bg-indigo-950/60 text-primary dark:text-primary-light border border-indigo-200 dark:border-indigo-800 hover:bg-primary hover:text-white dark:hover:bg-primary dark:hover:text-white transition-all text-xs font-semibold flex items-center gap-1.5 shadow-sm">
-                        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
-                        <span class="font-arabic font-bold">رخصة عقار</span>
-                        <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
-                    </a>
-
                     <!-- Theme Toggle -->
                     <button id="theme-toggle" aria-label="Toggle Dark/Light Mode" class="p-2 rounded-xl text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-all border border-transparent hover:border-slate-200 dark:hover:border-slate-700">
                         <i class="fas fa-moon text-base dark:hidden"></i>
@@ -313,15 +270,14 @@
                     <a href="#architecture" class="px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition">Architecture &amp; Clean Code</a>
                     <a href="#projects" class="px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition flex items-center justify-between">
                         <span>Projects</span>
-                        <span class="text-xs px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 dark:bg-emerald-900/50 dark:text-emerald-300 font-semibold font-arabic">رخصة عقار</span>
                     </a>
                     <a href="#experience" class="px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition">Work Experience</a>
                     <a href="#contact" class="px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition">Contact</a>
                     
                     <div class="pt-2">
-                        <a href="https://rokhsa-aqar.vercel.app/" target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-gradient-to-r from-primary to-secondary text-white font-semibold text-sm shadow-md">
-                            <span class="font-arabic">زيارة منصة رخصة عقار</span>
-                            <i class="fas fa-arrow-up-right-from-square text-xs"></i>
+                        <a href="https://github.com/jamal-sareea25" target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-gradient-to-r from-primary to-secondary text-white font-semibold text-sm shadow-md">
+                            <i class="fab fa-github text-sm"></i>
+                            <span>View GitHub</span>
                         </a>
                     </div>
                 </nav>
@@ -342,21 +298,20 @@
                 <div class="lg:col-span-7 space-y-6">
                     <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-indigo-50 dark:bg-indigo-950/70 border border-indigo-200 dark:border-indigo-800/80 text-primary dark:text-primary-light text-xs sm:text-sm font-semibold shadow-sm">
                         <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                        <span>Available for Software Engineering &amp; Architecture Roles</span>
+                        <span>Open to Junior / Full-Stack Developer Opportunities</span>
                     </div>
                     
                     <h1 class="text-4xl sm:text-5xl lg:text-6xl font-heading font-extrabold tracking-tight leading-[1.15]">
-                        Engineering Scalable Systems With 
-                        <span class="gradient-text block mt-1">Clean Architecture &amp; SOLID</span>
+                        Building Web &amp; Mobile Apps, 
+                        <span class="gradient-text block mt-1">Learning Clean Code Along the Way</span>
                     </h1>
                     
                     <p class="text-lg sm:text-xl text-slate-600 dark:text-slate-300 max-w-2xl font-normal leading-relaxed">
-                        I am <strong class="text-slate-900 dark:text-white font-semibold">Jamal Sareea</strong>, a Software Engineer &amp; Full-Stack Architect. 
-                        I specialize in building production-grade web &amp; mobile solutions with 
+                        I am <strong class="text-slate-900 dark:text-white font-semibold">Jamal Sareea</strong>, a Full-Stack Developer with 1+ year of experience building web and mobile applications with 
                         <span class="text-primary dark:text-primary-light font-semibold">Next.js</span>, 
                         <span class="text-primary dark:text-primary-light font-semibold">Laravel</span>, 
                         <span class="text-primary dark:text-primary-light font-semibold">PostgreSQL</span>, and 
-                        <span class="text-primary dark:text-primary-light font-semibold">Flutter</span>.
+                        <span class="text-primary dark:text-primary-light font-semibold">Flutter</span>. I am still learning and improving through real projects that I am actively developing.
                     </p>
                     
                     <!-- Quick architectural highlights badges -->
@@ -373,18 +328,21 @@
                         <span class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 text-xs font-semibold flex items-center gap-1.5 border border-slate-200 dark:border-slate-700">
                             <i class="fas fa-database text-purple-500"></i> PostgreSQL
                         </span>
+                        <span class="px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 text-xs font-semibold flex items-center gap-1.5 border border-slate-200 dark:border-slate-700">
+                            <i class="fas fa-cubes text-purple-600"></i> Odoo 19 Customization
+                        </span>
                     </div>
 
                     <!-- Call To Action Buttons -->
                     <div class="flex flex-wrap items-center gap-4 pt-2">
                         <a href="#projects" class="px-6 py-3.5 bg-gradient-to-r from-primary to-indigo-600 hover:from-primary-dark hover:to-primary text-white rounded-xl transition-all duration-300 shadow-lg shadow-indigo-500/25 hover:shadow-indigo-500/40 font-semibold text-base flex items-center gap-2 group">
-                            <span>Explore Featured Project</span>
+                            <span>Explore Projects</span>
                             <i class="fas fa-arrow-down text-sm group-hover:translate-y-1 transition-transform"></i>
                         </a>
                         
-                        <a href="https://rokhsa-aqar.vercel.app/" target="_blank" rel="noopener noreferrer" class="px-6 py-3.5 rounded-xl border border-slate-300 dark:border-slate-700 hover:border-primary text-slate-800 dark:text-slate-200 hover:text-primary dark:hover:text-primary-light hover:bg-white dark:hover:bg-slate-800/80 transition-all duration-300 font-semibold text-base flex items-center gap-2 shadow-sm">
-                            <span class="font-arabic font-bold">رخصة عقار</span>
-                            <span class="text-xs px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-400">Live</span>
+                        <a href="https://github.com/jamal-sareea25" target="_blank" rel="noopener noreferrer" class="px-6 py-3.5 rounded-xl border border-slate-300 dark:border-slate-700 hover:border-primary text-slate-800 dark:text-slate-200 hover:text-primary dark:hover:text-primary-light hover:bg-white dark:hover:bg-slate-800/80 transition-all duration-300 font-semibold text-base flex items-center gap-2 shadow-sm">
+                            <i class="fab fa-github text-base"></i>
+                            <span>View GitHub</span>
                             <i class="fas fa-arrow-up-right-from-square text-xs"></i>
                         </a>
                     </div>
@@ -407,7 +365,7 @@
                     </div>
                 </div>
                 
-                <!-- Right Column: Interactive Code Architecture Card -->
+                <!-- Right Column: Code Example Card -->
                 <div class="lg:col-span-5">
                     <div class="glow-card rounded-2xl bg-slate-900 border border-slate-700/80 shadow-2xl overflow-hidden relative">
                         <!-- Top Terminal Bar -->
@@ -416,7 +374,7 @@
                                 <span class="w-3 h-3 rounded-full bg-rose-500 inline-block"></span>
                                 <span class="w-3 h-3 rounded-full bg-amber-500 inline-block"></span>
                                 <span class="w-3 h-3 rounded-full bg-emerald-500 inline-block"></span>
-                                <span class="ml-2 font-code text-slate-300 font-medium">PermitService.ts</span>
+                                <span class="ml-2 font-code text-slate-300 font-medium">ExampleService.ts</span>
                             </div>
                             <div class="flex items-center gap-2">
                                 <span class="px-2 py-0.5 rounded text-[10px] font-code bg-emerald-950 text-emerald-400 border border-emerald-800/50">
@@ -427,26 +385,20 @@
                         
                         <!-- Code Body -->
                         <div class="p-5 font-code text-xs sm:text-sm leading-relaxed overflow-x-auto text-slate-300">
-<pre><code><span class="syntax-comment">// Domain Model &amp; UseCase: Rokhsa Aqar (رخصة عقار)</span>
-<span class="syntax-keyword">interface</span> <span class="syntax-class">IPermitRepository</span> {
-  <span class="syntax-function">findByOwnerId</span>(ownerId: <span class="syntax-class">UUID</span>): <span class="syntax-class">Promise</span>&lt;<span class="syntax-class">BuildingPermit</span>&gt;;
-  <span class="syntax-function">verifyOtpAndIssue</span>(permitId: <span class="syntax-class">string</span>, otp: <span class="syntax-class">string</span>): <span class="syntax-class">Promise</span>&lt;<span class="syntax-class">PermitStatus</span>&gt;;
+<pre><code><span class="syntax-comment">// A simple example of how I like to organize code</span>
+<span class="syntax-keyword">interface</span> <span class="syntax-class">IExampleRepository</span> {
+  <span class="syntax-function">findById</span>(id: <span class="syntax-class">string</span>): <span class="syntax-class">Promise</span>&lt;<span class="syntax-class">Example</span> | <span class="syntax-keyword">null</span>&gt;;
+  <span class="syntax-function">save</span>(example: <span class="syntax-class">Example</span>): <span class="syntax-class">Promise</span>&lt;<span class="syntax-keyword">void</span>&gt;;
 }
 
-<span class="syntax-keyword">export class</span> <span class="syntax-class">IssuePermitUseCase</span> {
+<span class="syntax-keyword">export class</span> <span class="syntax-class">ExampleService</span> {
   <span class="syntax-keyword">constructor</span>(
-    <span class="syntax-keyword">private readonly</span> <span class="syntax-property">permitRepo</span>: <span class="syntax-class">IPermitRepository</span>,
-    <span class="syntax-keyword">private readonly</span> <span class="syntax-property">authGuard</span>: <span class="syntax-class">SanctumJwtAuth</span>,
-    <span class="syntax-keyword">private readonly</span> <span class="syntax-property">otpService</span>: <span class="syntax-class">OtpVerificationService</span>
+    <span class="syntax-keyword">private readonly</span> <span class="syntax-property">repository</span>: <span class="syntax-class">IExampleRepository</span>
   ) {}
 
-  <span class="syntax-keyword">async</span> <span class="syntax-function">execute</span>(command: <span class="syntax-class">IssuePermitCommand</span>): <span class="syntax-class">Promise</span>&lt;<span class="syntax-class">Result</span>&gt; {
-    <span class="syntax-comment">// 1. Enforce SOLID: Dependency Inversion</span>
-    <span class="syntax-keyword">const</span> isValidOtp = <span class="syntax-keyword">await</span> <span class="syntax-keyword">this</span>.otpService.<span class="syntax-function">verify</span>(command.phone, command.otp);
-    <span class="syntax-keyword">if</span> (!isValidOtp) <span class="syntax-keyword">throw new</span> <span class="syntax-class">InvalidOtpException</span>();
-
-    <span class="syntax-comment">// 2. PostgreSQL Atomic Transaction</span>
-    <span class="syntax-keyword">return await</span> <span class="syntax-keyword">this</span>.permitRepo.<span class="syntax-function">verifyOtpAndIssue</span>(command.permitId, command.otp);
+  <span class="syntax-keyword">async</span> <span class="syntax-function">getExample</span>(id: <span class="syntax-class">string</span>) {
+    <span class="syntax-comment">// Keep business logic separate from the UI and database</span>
+    <span class="syntax-keyword">return await</span> <span class="syntax-keyword">this</span>.repository.<span class="syntax-function">findById</span>(id);
   }
 }</code></pre>
                         </div>
@@ -455,7 +407,7 @@
                         <div class="px-5 py-3 bg-slate-800/50 border-t border-slate-800 flex items-center justify-between text-xs text-slate-400">
                             <div class="flex items-center gap-2">
                                 <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                                <span>SOLID Compliant • Test Coverage 94%</span>
+                                <span>Learning Clean Architecture &amp; SOLID</span>
                             </div>
                             <span class="font-code text-slate-400">Next.js + Laravel</span>
                         </div>
@@ -471,20 +423,20 @@
         <div class="container mx-auto px-4">
             <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
                 <div class="p-3">
-                    <p class="text-3xl sm:text-4xl font-heading font-black text-primary dark:text-primary-light">5+</p>
+                    <p class="text-3xl sm:text-4xl font-heading font-black text-primary dark:text-primary-light">1+</p>
                     <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 font-medium mt-1">Years Development Experience</p>
                 </div>
                 <div class="p-3">
-                    <p class="text-3xl sm:text-4xl font-heading font-black text-secondary dark:text-secondary-light">100%</p>
-                    <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 font-medium mt-1">Clean Code &amp; SOLID Focus</p>
+                    <p class="text-3xl sm:text-4xl font-heading font-black text-secondary dark:text-secondary-light">4</p>
+                    <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 font-medium mt-1">Real Projects in Development</p>
                 </div>
                 <div class="p-3">
-                    <p class="text-3xl sm:text-4xl font-heading font-black text-emerald-500">Production</p>
-                    <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 font-medium mt-1">Ready Enterprise Systems</p>
+                    <p class="text-3xl sm:text-4xl font-heading font-black text-emerald-500">Full-Stack</p>
+                    <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 font-medium mt-1">Web &amp; Mobile Development</p>
                 </div>
                 <div class="p-3">
-                    <p class="text-3xl sm:text-4xl font-heading font-black text-purple-500">Full-Stack</p>
-                    <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 font-medium mt-1">Web, Mobile &amp; Cloud Architecture</p>
+                    <p class="text-3xl sm:text-4xl font-heading font-black text-purple-500">Always</p>
+                    <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 font-medium mt-1">Learning &amp; Improving</p>
                 </div>
             </div>
         </div>
@@ -494,9 +446,9 @@
     <section id="about" class="py-20 reveal-on-scroll">
         <div class="container mx-auto px-4">
             <div class="max-w-3xl mx-auto text-center mb-14">
-                <span class="text-xs uppercase tracking-widest font-bold text-primary dark:text-primary-light">Professional Profile</span>
+                <span class="text-xs uppercase tracking-widest font-bold text-primary dark:text-primary-light">Profile</span>
                 <h2 class="text-3xl sm:text-4xl font-heading font-bold text-slate-900 dark:text-white mt-2">
-                    About Me &amp; My Engineering Philosophy
+                    About Me
                 </h2>
                 <div class="w-16 h-1 bg-gradient-to-r from-primary to-secondary mx-auto mt-4 rounded-full"></div>
             </div>
@@ -505,17 +457,13 @@
                 <!-- Bio card -->
                 <div class="lg:col-span-7 bg-white dark:bg-slate-800/80 rounded-2xl p-7 sm:p-9 shadow-lg border border-slate-200/80 dark:border-slate-700/80">
                     <h3 class="text-2xl font-bold font-heading text-slate-900 dark:text-white mb-4">
-                        Software Engineer with an Architectural-First Mindset
+                        Full-Stack Developer, Still Learning and Growing
                     </h3>
                     <p class="text-slate-600 dark:text-slate-300 leading-relaxed mb-4">
-                        I am dedicated to crafting robust, high-availability web and mobile architectures. 
-                        Rather than just writing code that runs, my mission is to deliver software that can scale gracefully, 
-                        withstand rapid business changes, and maintain high testability and maintainability over time.
+                        I am a full-stack developer with 1+ year of experience. I enjoy building web and mobile applications, and I try to write clear, organized code that is easy to understand and improve over time.
                     </p>
                     <p class="text-slate-600 dark:text-slate-300 leading-relaxed mb-6">
-                        From designing complex governmental systems like <strong class="text-primary dark:text-primary-light font-arabic">رخصة عقار</strong> 
-                        to architecting reactive cross-platform mobile apps with Flutter and backend microservices with Laravel, 
-                        I bring a rigorous adherence to Clean Architecture, SOLID principles, and automated reliability.
+                        I am currently working on real projects including <strong class="text-primary dark:text-primary-light font-arabic">رخصة عقار</strong> (Rokhsa Aqar), LaraFix, a laundry management system, and Khadah Edu. These projects are still in development, and through them I am learning Clean Architecture, SOLID principles, and better development practices. I also work on <strong>Odoo</strong> as a technical manager, customizing the system and its modules to fit business needs.
                     </p>
                     
                     <div class="grid sm:grid-cols-2 gap-4 pt-2">
@@ -534,8 +482,8 @@
                                 <i class="fas fa-lock text-sm"></i>
                             </div>
                             <div>
-                                <h4 class="font-semibold text-slate-900 dark:text-white text-sm">Enterprise Security</h4>
-                                <p class="text-xs text-slate-500 dark:text-slate-400">JWT, Laravel Sanctum, role-based RBAC, and two-factor OTP verification.</p>
+                                <h4 class="font-semibold text-slate-900 dark:text-white text-sm">Authentication &amp; Security</h4>
+                                <p class="text-xs text-slate-500 dark:text-slate-400">Working with JWT, Laravel Sanctum, roles and permissions, and OTP verification.</p>
                             </div>
                         </div>
                         
@@ -544,8 +492,8 @@
                                 <i class="fas fa-database text-sm"></i>
                             </div>
                             <div>
-                                <h4 class="font-semibold text-slate-900 dark:text-white text-sm">High-Performance DBs</h4>
-                                <p class="text-xs text-slate-500 dark:text-slate-400">PostgreSQL spatial zoning, transactions, indexes, and normalization.</p>
+                                <h4 class="font-semibold text-slate-900 dark:text-white text-sm">Databases</h4>
+                                <p class="text-xs text-slate-500 dark:text-slate-400">Designing PostgreSQL and MySQL tables, relationships, and queries.</p>
                             </div>
                         </div>
                         
@@ -579,7 +527,7 @@
                         </div>
                         <h4 class="font-bold font-heading text-slate-900 dark:text-white mb-1">Backend &amp; APIs</h4>
                         <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
-                            Scalable REST APIs using Laravel, PHP 8+, PostgreSQL, Redis &amp; Clean Architecture.
+                            REST APIs using Laravel, PHP 8+, PostgreSQL, and Redis.
                         </p>
                     </div>
                     
@@ -597,9 +545,9 @@
                         <div class="w-12 h-12 rounded-xl bg-purple-500/10 dark:bg-purple-500/20 flex items-center justify-center text-purple-600 dark:text-purple-400 mb-3">
                             <i class="fas fa-sitemap text-xl"></i>
                         </div>
-                        <h4 class="font-bold font-heading text-slate-900 dark:text-white mb-1">System Architecture</h4>
+                        <h4 class="font-bold font-heading text-slate-900 dark:text-white mb-1">Code Organization</h4>
                         <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
-                            System decomposition, database modeling, authentication pipelines, and CI/CD workflows.
+                            Organizing code into clear layers, modeling databases, and handling authentication.
                         </p>
                     </div>
                 </div>
@@ -616,7 +564,7 @@
                     Technical Stack &amp; Specializations
                 </h2>
                 <p class="text-slate-600 dark:text-slate-400 mt-2 text-sm sm:text-base">
-                    Production-proven technologies powering enterprise web applications, mobile platforms, and secure APIs.
+                    Technologies I use in my projects and continue to learn and improve with.
                 </p>
                 <div class="w-16 h-1 bg-gradient-to-r from-primary to-secondary mx-auto mt-4 rounded-full"></div>
             </div>
@@ -802,7 +750,7 @@
                         </div>
                         <div>
                             <h3 class="font-bold font-heading text-lg text-slate-900 dark:text-white">Architecture Principles</h3>
-                            <span class="text-xs text-slate-500 dark:text-slate-400">Scalable System Design</span>
+                            <span class="text-xs text-slate-500 dark:text-slate-400">Code Organization</span>
                         </div>
                     </div>
                     
@@ -877,7 +825,29 @@
                             </div>
                         </div>
                     </div>
+                
+                <!-- 7. Odoo ERP Customization -->
+                <div class="bg-white dark:bg-slate-800 rounded-2xl p-6 shadow-md border border-slate-200 dark:border-slate-700/80 glow-card">
+                    <div class="flex items-center gap-3 mb-5">
+                        <div class="w-10 h-10 rounded-xl bg-purple-100 dark:bg-purple-950 flex items-center justify-center text-purple-700 dark:text-purple-300">
+                            <i class="fas fa-cubes text-lg"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold font-heading text-lg text-slate-900 dark:text-white">Odoo ERP</h3>
+                            <span class="text-xs text-slate-500 dark:text-slate-400">System &amp; Module Customization</span>
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap gap-2 mb-6">
+                        <span class="px-2.5 py-1 rounded-lg bg-purple-50 dark:bg-purple-950/60 text-purple-700 dark:text-purple-300 text-xs font-semibold border border-purple-200 dark:border-purple-800">Odoo 19</span>
+                        <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-slate-700 dark:text-slate-300 text-xs font-medium">Module Customization</span>
+                        <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-slate-700 dark:text-slate-300 text-xs font-medium">Business Workflows</span>
+                        <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-700/60 text-slate-700 dark:text-slate-300 text-xs font-medium">Technical Management</span>
+                    </div>
+                    <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
+                        I work on Odoo 19 as a technical manager. With a colleague, I customized the system for an automotive workshop and vehicle inspection &amp; maintenance facility, adapting modules and workflows to match its business needs.
+                    </p>
                 </div>
+</div>
             </div>
         </div>
     </section>
@@ -886,7 +856,7 @@
     <section id="architecture" class="py-20 reveal-on-scroll">
         <div class="container mx-auto px-4">
             <div class="max-w-3xl mx-auto text-center mb-14">
-                <span class="text-xs uppercase tracking-widest font-bold text-primary dark:text-primary-light">Architectural Expertise</span>
+                <span class="text-xs uppercase tracking-widest font-bold text-primary dark:text-primary-light">What I Am Learning</span>
                 <h2 class="text-3xl sm:text-4xl font-heading font-bold text-slate-900 dark:text-white mt-2">
                     Clean Architecture &amp; SOLID Principles
                 </h2>
@@ -907,7 +877,7 @@
                             Clean Architecture
                         </h3>
                         <p class="text-xs text-slate-500 dark:text-slate-400 mb-4">
-                            Applied in enterprise projects like <em>رخصة عقار</em> for total separation of concerns.
+                            Concepts I am learning and applying gradually in my projects to keep code organized.
                         </p>
                         <ul class="space-y-2.5 text-xs text-slate-600 dark:text-slate-300">
                             <li class="flex items-start gap-2">
@@ -929,7 +899,7 @@
                         </ul>
                     </div>
                     <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-700/60 text-xs text-primary dark:text-primary-light font-semibold">
-                        Used for: Complex Enterprise &amp; High-Security Platforms
+                        Learning goal: clearer, more maintainable code
                     </div>
                 </div>
 
@@ -943,7 +913,7 @@
                             SOLID Principles
                         </h3>
                         <p class="text-xs text-slate-500 dark:text-slate-400 mb-4">
-                            Standard design discipline enforced across Laravel and TypeScript backends.
+                            Design principles I am learning to apply in Laravel and TypeScript code.
                         </p>
                         <ul class="space-y-2.5 text-xs text-slate-600 dark:text-slate-300">
                             <li class="flex items-start gap-2">
@@ -969,7 +939,7 @@
                         </ul>
                     </div>
                     <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-700/60 text-xs text-secondary dark:text-secondary-light font-semibold">
-                        Used for: Maintainable, Test-Driven Codebases
+                        Learning goal: maintainable code
                     </div>
                 </div>
 
@@ -983,7 +953,7 @@
                             MVC &amp; MVVM Patterns
                         </h3>
                         <p class="text-xs text-slate-500 dark:text-slate-400 mb-4">
-                            Proven patterns tailored for web controllers and reactive mobile state.
+                            Patterns I use to organize web controllers and mobile app state.
                         </p>
                         <ul class="space-y-2.5 text-xs text-slate-600 dark:text-slate-300">
                             <li class="flex items-start gap-2">
@@ -1019,257 +989,165 @@
             <!-- Section Title -->
             <div class="max-w-3xl mx-auto text-center mb-14">
                 <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-indigo-100 text-primary dark:bg-indigo-950 dark:text-primary-light">
-                    <i class="fas fa-star text-amber-500"></i> Portfolio Showcase
+                    <i class="fas fa-folder-open text-amber-500"></i> My Work
                 </span>
                 <h2 class="text-3xl sm:text-5xl font-heading font-extrabold text-slate-900 dark:text-white mt-3">
-                    Featured Projects
+                    Projects
                 </h2>
                 <p class="text-slate-600 dark:text-slate-400 mt-3 text-sm sm:text-base max-w-xl mx-auto">
-                    Showcasing production-ready enterprise applications alongside upcoming architectural prototypes.
+                    Real projects I am building and improving. They are not finished products yet — each one is still in development.
                 </p>
                 <div class="w-16 h-1 bg-gradient-to-r from-primary to-secondary mx-auto mt-4 rounded-full"></div>
             </div>
             
-            <!-- #1 PRIMARY FEATURED PROJECT: رخصة عقار (Rokhsa Aqar) -->
-            <div id="rokhsa-aqar" class="featured-border rounded-2xl bg-white dark:bg-slate-800/95 shadow-2xl p-6 sm:p-10 mb-16 relative overflow-hidden transition-all duration-300">
-                
-                <!-- Ambient Glow inside Card -->
-                <div class="absolute -top-24 -right-24 w-80 h-80 bg-gradient-to-br from-primary/10 via-secondary/15 to-transparent rounded-full blur-2xl pointer-events-none"></div>
-
-                <div class="grid lg:grid-cols-12 gap-8 lg:gap-12 items-center relative z-10">
-                    
-                    <!-- Left Details Column -->
-                    <div class="lg:col-span-7 space-y-5">
-                        
-                        <!-- Badges Header -->
-                        <div class="flex flex-wrap items-center gap-2">
-                            <span class="px-3 py-1 rounded-full bg-gradient-to-r from-indigo-600 to-primary text-white text-xs font-bold shadow-sm flex items-center gap-1.5">
-                                <i class="fas fa-crown text-amber-300 text-xs"></i>
-                                #1 Featured Project
-                            </span>
-                            <span class="px-2.5 py-1 rounded-full bg-emerald-100 dark:bg-emerald-950/80 text-emerald-700 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-800 text-xs font-semibold flex items-center gap-1.5">
-                                <span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
-                                Production Ready
-                            </span>
-                            <span class="px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-300 text-xs font-medium">
-                                Clean Architecture
-                            </span>
-                        </div>
-                        
-                        <!-- Project Title (Dual Arabic/English) -->
-                        <div>
-                            <div class="flex items-center gap-3">
-                                <h3 class="text-3xl sm:text-4xl font-heading font-black text-slate-900 dark:text-white">
-                                    <span class="font-arabic">رخصة عقار</span>
-                                    <span class="text-slate-400 font-light text-2xl sm:text-3xl">| Rokhsa Aqar</span>
-                                </h3>
+            <!-- Real Projects Grid (in development) -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-2 gap-6 sm:gap-8 mb-16">
+                <div class="glow-card bg-white dark:bg-slate-800/90 rounded-2xl overflow-hidden shadow-md border border-slate-200 dark:border-slate-700/80 flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-gradient-to-br from-indigo-900 via-indigo-950 to-slate-900 relative flex items-center justify-center p-6 overflow-hidden">
+                            <div class="absolute inset-0 bg-grid-pattern opacity-10"></div>
+                            <div class="text-center relative z-10">
+                                <div class="w-14 h-14 rounded-2xl bg-indigo-500/20 text-indigo-400 border-indigo-500/30 border flex items-center justify-center mx-auto mb-2 text-2xl shadow-inner">
+                                    <i class="fas fa-building"></i>
+                                </div>
+                                <span class="font-arabic text-white font-bold text-sm">رخصة عقار</span>
                             </div>
-                            <p class="text-sm font-semibold text-primary dark:text-primary-light mt-1 font-arabic">
-                                منصة تصاريح البناء العقاري الرقمية - Real Estate Building Permits &amp; Licensing Platform
+                            <div class="absolute top-3 right-3 px-2.5 py-1 rounded-full text-[11px] font-bold font-arabic bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-800">
+                                قيد التطوير • In Development
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-lg font-bold font-heading text-slate-900 dark:text-white mb-2">
+                                رخصة عقار | Rokhsa Aqar
+                            </h4>
+                            <p class="text-slate-600 dark:text-slate-400 text-xs sm:text-sm leading-relaxed mb-4">
+                                A real-estate building permits platform that I am building and improving. It is a real project still in development, not a finished product.
                             </p>
-                        </div>
-                        
-                        <!-- Description -->
-                        <p class="text-slate-600 dark:text-slate-300 text-sm sm:text-base leading-relaxed">
-                            A production-ready digital government &amp; real estate platform engineered to automate and streamline the application, 
-                            inspection, engineering review, and issuance of building permits. Built with an enterprise-grade decoupling strategy, 
-                            strict adherence to <strong class="text-slate-900 dark:text-white">Clean Architecture</strong> and 
-                            <strong class="text-slate-900 dark:text-white">SOLID principles</strong> to guarantee scalability, transaction integrity, and audit compliance.
-                        </p>
-                        
-                        <!-- Core Architecture & Stack Matrix -->
-                        <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-2 text-xs">
-                            <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-900/60 border border-slate-200 dark:border-slate-700">
-                                <div class="text-primary font-bold flex items-center gap-1.5 mb-1">
-                                    <i class="fab fa-react"></i> Next.js Frontend
-                                </div>
-                                <p class="text-slate-500 dark:text-slate-400">SSR/SSG, Tailwind CSS, Responsive RTL, Vercel Edge.</p>
-                            </div>
-                            <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-900/60 border border-slate-200 dark:border-slate-700">
-                                <div class="text-rose-500 font-bold flex items-center gap-1.5 mb-1">
-                                    <i class="fab fa-laravel"></i> Laravel Backend
-                                </div>
-                                <p class="text-slate-500 dark:text-slate-400">Clean Architecture, SOLID, Service &amp; Repository layers.</p>
-                            </div>
-                            <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-900/60 border border-slate-200 dark:border-slate-700">
-                                <div class="text-secondary font-bold flex items-center gap-1.5 mb-1">
-                                    <i class="fas fa-database"></i> PostgreSQL
-                                </div>
-                                <p class="text-slate-500 dark:text-slate-400">Relational schemas, transactional integrity &amp; indexing.</p>
-                            </div>
-                            <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-900/60 border border-slate-200 dark:border-slate-700">
-                                <div class="text-emerald-500 font-bold flex items-center gap-1.5 mb-1">
-                                    <i class="fas fa-key"></i> JWT / Sanctum
-                                </div>
-                                <p class="text-slate-500 dark:text-slate-400">Multi-tenant role-based RBAC authorization.</p>
-                            </div>
-                            <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-900/60 border border-slate-200 dark:border-slate-700">
-                                <div class="text-amber-500 font-bold flex items-center gap-1.5 mb-1">
-                                    <i class="fas fa-shield-halved"></i> OTP Verification
-                                </div>
-                                <p class="text-slate-500 dark:text-slate-400">Two-factor SMS verification for license issuance.</p>
-                            </div>
-                            <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-900/60 border border-slate-200 dark:border-slate-700">
-                                <div class="text-purple-500 font-bold flex items-center gap-1.5 mb-1">
-                                    <i class="fas fa-layer-group"></i> Clean Code
-                                </div>
-                                <p class="text-slate-500 dark:text-slate-400">Strict Single Responsibility &amp; Dependency Inversion.</p>
-                            </div>
-                        </div>
-
-                        <!-- Action Buttons -->
-                        <div class="flex flex-wrap items-center gap-3 pt-3">
-                            <!-- Live Vercel Button -->
-                            <a href="https://rokhsa-aqar.vercel.app/" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-xl bg-gradient-to-r from-primary to-indigo-600 hover:from-primary-dark hover:to-primary text-white font-semibold text-sm flex items-center gap-2 shadow-lg shadow-indigo-500/25 hover:shadow-indigo-500/40 transition-all">
-                                <i class="fas fa-globe text-base"></i>
-                                <span>Live Demo (Vercel)</span>
-                                <i class="fas fa-arrow-up-right-from-square text-xs ml-1"></i>
-                            </a>
-                            
-                            <!-- Repositories Link -->
-                            <a href="https://github.com/jamal-sareea25" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-xl bg-slate-900 dark:bg-slate-700 hover:bg-slate-800 text-white font-semibold text-sm flex items-center gap-2 transition-all">
-                                <i class="fab fa-github text-base"></i>
-                                <span>Repositories</span>
-                                <i class="fas fa-external-link-alt text-xs ml-0.5"></i>
-                            </a>
-                            
-                            <!-- Architecture Modal Trigger / Details Toggle -->
-                            <button onclick="document.getElementById('rokhsa-arch-modal').classList.toggle('hidden')" class="px-4 py-3 rounded-xl border border-slate-300 dark:border-slate-600 hover:border-primary text-slate-700 dark:text-slate-300 hover:text-primary dark:hover:text-primary-light font-semibold text-sm flex items-center gap-2 transition-all">
-                                <i class="fas fa-diagram-project text-base text-primary"></i>
-                                <span>Architecture Details</span>
-                            </button>
-                        </div>
-                    </div>
-                    
-                    <!-- Right Visual Interactive Preview -->
-                    <div class="lg:col-span-5">
-                        <div class="rounded-2xl overflow-hidden bg-slate-900 border border-slate-700/80 shadow-2xl">
-                            <!-- Browser mock bar -->
-                            <div class="px-4 py-2.5 bg-slate-800/90 border-b border-slate-700 flex items-center justify-between text-xs text-slate-400">
-                                <div class="flex items-center gap-1.5">
-                                    <span class="w-3 h-3 rounded-full bg-red-500 inline-block"></span>
-                                    <span class="w-3 h-3 rounded-full bg-yellow-500 inline-block"></span>
-                                    <span class="w-3 h-3 rounded-full bg-green-500 inline-block"></span>
-                                </div>
-                                <div class="bg-slate-900 px-3 py-1 rounded text-[11px] font-code text-slate-300 flex items-center gap-1 border border-slate-700/50">
-                                    <i class="fas fa-lock text-[10px] text-emerald-400"></i>
-                                    <span>https://rokhsa-aqar.vercel.app</span>
-                                </div>
-                                <a href="https://rokhsa-aqar.vercel.app/" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-white transition">
-                                    <i class="fas fa-external-link-alt text-xs"></i>
-                                </a>
-                            </div>
-
-                            <!-- Interactive Card Graphic / Workflow -->
-                            <div class="p-6 bg-gradient-to-b from-slate-900 via-slate-900 to-indigo-950/40 text-white">
-                                <div class="flex items-center justify-between mb-4 pb-3 border-b border-slate-800">
-                                    <div>
-                                        <h4 class="font-bold text-base font-arabic">منصة رخصة عقار الإلكترونية</h4>
-                                        <p class="text-xs text-slate-400">نظام استخراج تصاريح البناء والهندسة</p>
-                                    </div>
-                                    <span class="px-2.5 py-1 rounded-md text-[11px] font-semibold bg-emerald-500/20 text-emerald-400 border border-emerald-500/30">
-                                        Active Vercel Build
-                                    </span>
-                                </div>
-                                
-                                <!-- Workflow Step Nodes -->
-                                <div class="space-y-3 font-arabic text-xs">
-                                    <div class="flex items-center justify-between p-2.5 rounded-lg bg-slate-800/70 border border-slate-700">
-                                        <div class="flex items-center gap-2.5">
-                                            <div class="w-6 h-6 rounded-full bg-primary/30 text-primary-light flex items-center justify-center font-bold text-[10px]">1</div>
-                                            <span>تقديم طلب الرخصة وتدقيق الوثائق</span>
-                                        </div>
-                                        <span class="text-[10px] text-emerald-400 font-sans font-medium">Verified</span>
-                                    </div>
-
-                                    <div class="flex items-center justify-between p-2.5 rounded-lg bg-slate-800/70 border border-slate-700">
-                                        <div class="flex items-center gap-2.5">
-                                            <div class="w-6 h-6 rounded-full bg-secondary/30 text-secondary-light flex items-center justify-center font-bold text-[10px]">2</div>
-                                            <span>المعاينة الميدانية والرفع المساحي</span>
-                                        </div>
-                                        <span class="text-[10px] text-emerald-400 font-sans font-medium">PostGIS / Map</span>
-                                    </div>
-
-                                    <div class="flex items-center justify-between p-2.5 rounded-lg bg-slate-800/70 border border-slate-700">
-                                        <div class="flex items-center gap-2.5">
-                                            <div class="w-6 h-6 rounded-full bg-amber-500/30 text-amber-400 flex items-center justify-center font-bold text-[10px]">3</div>
-                                            <span>التحقق عبر رمز التحقق (OTP)</span>
-                                        </div>
-                                        <span class="text-[10px] text-amber-400 font-sans font-medium">2FA SMS</span>
-                                    </div>
-
-                                    <div class="flex items-center justify-between p-2.5 rounded-lg bg-slate-800/70 border border-slate-700">
-                                        <div class="flex items-center gap-2.5">
-                                            <div class="w-6 h-6 rounded-full bg-emerald-500/30 text-emerald-400 flex items-center justify-center font-bold text-[10px]">4</div>
-                                            <span>إصدار الرخصة الرقمية والباركود الذكي</span>
-                                        </div>
-                                        <span class="text-[10px] text-emerald-400 font-sans font-medium">Issued PDF</span>
-                                    </div>
-                                </div>
-
-                                <!-- Live deployment launcher button inside visual card -->
-                                <div class="mt-5">
-                                    <a href="https://rokhsa-aqar.vercel.app/" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 rounded-xl bg-primary hover:bg-primary-dark text-white font-semibold text-xs flex items-center justify-center gap-2 transition shadow-md">
-                                        <span>Open Live Site: rokhsa-aqar.vercel.app</span>
-                                        <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
-                                    </a>
-                                </div>
+                            <div class="flex flex-wrap gap-1.5 mb-5">
+                                <span class="px-2 py-0.5 rounded text-[11px] bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-300 font-medium">Next.js</span>
+                                <span class="px-2 py-0.5 rounded text-[11px] bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-300 font-medium">Laravel</span>
+                                <span class="px-2 py-0.5 rounded text-[11px] bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-300 font-medium">PostgreSQL</span>
                             </div>
                         </div>
                     </div>
-
-                </div>
-
-                <!-- Expanded Architecture Breakdown (Collapsible / Modal) -->
-                <div id="rokhsa-arch-modal" class="hidden mt-8 pt-6 border-t border-slate-200 dark:border-slate-700">
-                    <h4 class="text-lg font-bold font-heading text-slate-900 dark:text-white mb-4 flex items-center gap-2">
-                        <i class="fas fa-sitemap text-primary"></i>
-                        <span>Detailed Architecture Breakdown: "رخصة عقار"</span>
-                    </h4>
-                    
-                    <div class="grid md:grid-cols-3 gap-4 text-xs">
-                        <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-900/80 border border-slate-200 dark:border-slate-700">
-                            <h5 class="font-bold text-slate-800 dark:text-white mb-2 flex items-center gap-1.5">
-                                <span class="w-2 h-2 rounded-full bg-primary inline-block"></span>
-                                Frontend Presentation (Next.js)
-                            </h5>
-                            <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
-                                Built with Next.js App Router, React Server Components for ultra-fast first-paint, Tailwind CSS for fluid responsive layout, and full Arabic RTL layout support. Integrates client-side validation and interactive permit tracking portals.
-                            </p>
-                        </div>
-                        
-                        <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-900/80 border border-slate-200 dark:border-slate-700">
-                            <h5 class="font-bold text-slate-800 dark:text-white mb-2 flex items-center gap-1.5">
-                                <span class="w-2 h-2 rounded-full bg-rose-500 inline-block"></span>
-                                Application &amp; Domain (Laravel + SOLID)
-                            </h5>
-                            <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
-                                Segregated into domain entities, repositories, and use-case service classes. Controllers contain zero business logic. Dependency Inversion ensures SMS providers, PDF generators, and notification buses can be swapped without touching core rules.
-                            </p>
-                        </div>
-
-                        <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-900/80 border border-slate-200 dark:border-slate-700">
-                            <h5 class="font-bold text-slate-800 dark:text-white mb-2 flex items-center gap-1.5">
-                                <span class="w-2 h-2 rounded-full bg-secondary inline-block"></span>
-                                Persistence &amp; Security Layer
-                            </h5>
-                            <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
-                                PostgreSQL ensures high relational integrity with transactional ACID rollbacks. Laravel Sanctum &amp; JWT manage token rotation and role authorization, while SMS OTP gateways verify high-privilege operations.
-                            </p>
-                        </div>
+                    <div class="px-6 pb-6 pt-2 border-t border-slate-100 dark:border-slate-700/60 flex items-center justify-between text-xs text-slate-500 dark:text-slate-400">
+                        <span class="flex items-center gap-1.5">
+                            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                            In development
+                        </span>
+                        <a href="https://rokhsa-aqar.vercel.app/" target="_blank" rel="noopener noreferrer" class="font-semibold text-primary dark:text-primary-light hover:underline flex items-center gap-1.5">View project <i class="fas fa-arrow-up-right-from-square text-[10px]"></i></a>
                     </div>
                 </div>
 
+                <div class="glow-card bg-white dark:bg-slate-800/90 rounded-2xl overflow-hidden shadow-md border border-slate-200 dark:border-slate-700/80 flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-gradient-to-br from-sky-900 via-slate-900 to-indigo-950 relative flex items-center justify-center p-6 overflow-hidden">
+                            <div class="absolute inset-0 bg-grid-pattern opacity-10"></div>
+                            <div class="text-center relative z-10">
+                                <div class="w-14 h-14 rounded-2xl bg-sky-500/20 text-sky-400 border-sky-500/30 border flex items-center justify-center mx-auto mb-2 text-2xl shadow-inner">
+                                    <i class="fas fa-screwdriver-wrench"></i>
+                                </div>
+                                <span class="font-arabic text-white font-bold text-sm">لارا فيكس</span>
+                            </div>
+                            <div class="absolute top-3 right-3 px-2.5 py-1 rounded-full text-[11px] font-bold font-arabic bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-800">
+                                قيد التطوير • In Development
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-lg font-bold font-heading text-slate-900 dark:text-white mb-2">
+                                LaraFix | لارا فيكس
+                            </h4>
+                            <p class="text-slate-600 dark:text-slate-400 text-xs sm:text-sm leading-relaxed mb-4">
+                                A software project currently in development and continuous improvement.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 pt-2 border-t border-slate-100 dark:border-slate-700/60 flex items-center justify-between text-xs text-slate-500 dark:text-slate-400">
+                        <span class="flex items-center gap-1.5">
+                            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                            In development
+                        </span>
+                        <span class="font-arabic font-semibold text-slate-400">قيد التطوير</span>
+                    </div>
+                </div>
+
+                <div class="glow-card bg-white dark:bg-slate-800/90 rounded-2xl overflow-hidden shadow-md border border-slate-200 dark:border-slate-700/80 flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-gradient-to-br from-emerald-900 via-slate-900 to-teal-950 relative flex items-center justify-center p-6 overflow-hidden">
+                            <div class="absolute inset-0 bg-grid-pattern opacity-10"></div>
+                            <div class="text-center relative z-10">
+                                <div class="w-14 h-14 rounded-2xl bg-emerald-500/20 text-emerald-400 border-emerald-500/30 border flex items-center justify-center mx-auto mb-2 text-2xl shadow-inner">
+                                    <i class="fas fa-shirt"></i>
+                                </div>
+                                <span class="font-arabic text-white font-bold text-sm">نظام المغسلة</span>
+                            </div>
+                            <div class="absolute top-3 right-3 px-2.5 py-1 rounded-full text-[11px] font-bold font-arabic bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-800">
+                                قيد التطوير • In Development
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-lg font-bold font-heading text-slate-900 dark:text-white mb-2">
+                                Laundry Management System | نظام المغسلة
+                            </h4>
+                            <p class="text-slate-600 dark:text-slate-400 text-xs sm:text-sm leading-relaxed mb-4">
+                                A system for managing laundry operations, such as organizing orders and customers. Still in development and being improved.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 pt-2 border-t border-slate-100 dark:border-slate-700/60 flex items-center justify-between text-xs text-slate-500 dark:text-slate-400">
+                        <span class="flex items-center gap-1.5">
+                            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                            In development
+                        </span>
+                        <span class="font-arabic font-semibold text-slate-400">قيد التطوير</span>
+                    </div>
+                </div>
+
+                <div class="glow-card bg-white dark:bg-slate-800/90 rounded-2xl overflow-hidden shadow-md border border-slate-200 dark:border-slate-700/80 flex flex-col justify-between">
+                    <div>
+                        <div class="h-44 bg-gradient-to-br from-purple-900 via-slate-900 to-indigo-950 relative flex items-center justify-center p-6 overflow-hidden">
+                            <div class="absolute inset-0 bg-grid-pattern opacity-10"></div>
+                            <div class="text-center relative z-10">
+                                <div class="w-14 h-14 rounded-2xl bg-purple-500/20 text-purple-400 border-purple-500/30 border flex items-center justify-center mx-auto mb-2 text-2xl shadow-inner">
+                                    <i class="fas fa-graduation-cap"></i>
+                                </div>
+                                <span class="font-arabic text-white font-bold text-sm">Khadah Edu</span>
+                            </div>
+                            <div class="absolute top-3 right-3 px-2.5 py-1 rounded-full text-[11px] font-bold font-arabic bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-800">
+                                قيد التطوير • In Development
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <h4 class="text-lg font-bold font-heading text-slate-900 dark:text-white mb-2">
+                                Khadah Edu
+                            </h4>
+                            <p class="text-slate-600 dark:text-slate-400 text-xs sm:text-sm leading-relaxed mb-4">
+                                A website to help university students and support web development skills. Currently being improved.
+                            </p>
+                            <div class="flex flex-wrap gap-1.5 mb-5">
+                                <span class="px-2 py-0.5 rounded text-[11px] bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-300 font-medium">HTML</span>
+                                <span class="px-2 py-0.5 rounded text-[11px] bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-300 font-medium">Web</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 pt-2 border-t border-slate-100 dark:border-slate-700/60 flex items-center justify-between text-xs text-slate-500 dark:text-slate-400">
+                        <span class="flex items-center gap-1.5">
+                            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                            In development
+                        </span>
+                        <a href="https://github.com/jamal-sareea25/khatah-Edu-repository" target="_blank" rel="noopener noreferrer" class="font-semibold text-primary dark:text-primary-light hover:underline flex items-center gap-1.5">View project <i class="fas fa-arrow-up-right-from-square text-[10px]"></i></a>
+                    </div>
+                </div>
             </div>
 
             <!-- Header for Upcoming Projects ("Coming Soon" / قريباً) -->
             <div class="flex items-center justify-between mb-8 pb-3 border-b border-slate-200 dark:border-slate-800">
                 <div>
                     <h3 class="text-2xl font-heading font-bold text-slate-900 dark:text-white">
-                        Upcoming &amp; Pipeline Projects
+                        Project Ideas — Coming Soon
                     </h3>
                     <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
-                        Architectural designs and systems currently in development and prototyping.
+                        Ideas I plan to build next; not completed projects yet.
                     </p>
                 </div>
                 <span class="px-3 py-1 rounded-full text-xs font-semibold bg-amber-100 text-amber-800 dark:bg-amber-950 dark:text-amber-300 border border-amber-300 dark:border-amber-800 font-arabic">
@@ -1321,13 +1199,13 @@
                     <div class="px-6 pb-6 pt-2 border-t border-slate-100 dark:border-slate-700/60 flex items-center justify-between text-xs text-slate-500 dark:text-slate-400">
                         <span class="flex items-center gap-1.5">
                             <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
-                            In Architecture Phase
+                            Planned
                         </span>
-                        <span class="font-arabic font-semibold text-primary dark:text-primary-light">قيد التطوير</span>
+                        <span class="font-arabic font-semibold text-primary dark:text-primary-light">مخطط لها</span>
                     </div>
                 </div>
 
-                <!-- Coming Soon Project 2: Multi-Tenant Enterprise ERP / CRM System -->
+                <!-- Coming Soon Project 2: Multi-Tenant ERP / CRM System -->
                 <div class="glow-card bg-white dark:bg-slate-800/90 rounded-2xl overflow-hidden shadow-md border border-slate-200 dark:border-slate-700/80 flex flex-col justify-between">
                     <div>
                         <!-- Header banner -->
@@ -1367,9 +1245,9 @@
                     <div class="px-6 pb-6 pt-2 border-t border-slate-100 dark:border-slate-700/60 flex items-center justify-between text-xs text-slate-500 dark:text-slate-400">
                         <span class="flex items-center gap-1.5">
                             <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
-                            Database Modeling Phase
+                            Planned
                         </span>
-                        <span class="font-arabic font-semibold text-secondary dark:text-secondary-light">قيد التخطيط</span>
+                        <span class="font-arabic font-semibold text-secondary dark:text-secondary-light">مخطط لها</span>
                     </div>
                 </div>
 
@@ -1413,9 +1291,9 @@
                     <div class="px-6 pb-6 pt-2 border-t border-slate-100 dark:border-slate-700/60 flex items-center justify-between text-xs text-slate-500 dark:text-slate-400">
                         <span class="flex items-center gap-1.5">
                             <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
-                            UI/UX Prototyping
+                            Planned
                         </span>
-                        <span class="font-arabic font-semibold text-emerald-500">قيد التصميم</span>
+                        <span class="font-arabic font-semibold text-emerald-500">مخطط لها</span>
                     </div>
                 </div>
 
@@ -1459,9 +1337,9 @@
                     <div class="px-6 pb-6 pt-2 border-t border-slate-100 dark:border-slate-700/60 flex items-center justify-between text-xs text-slate-500 dark:text-slate-400">
                         <span class="flex items-center gap-1.5">
                             <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
-                            Telemetry Protocol Design
+                            Planned
                         </span>
-                        <span class="font-arabic font-semibold text-amber-500">قيد التجهيز</span>
+                        <span class="font-arabic font-semibold text-amber-500">مخطط لها</span>
                     </div>
                 </div>
 
@@ -1505,9 +1383,9 @@
                     <div class="px-6 pb-6 pt-2 border-t border-slate-100 dark:border-slate-700/60 flex items-center justify-between text-xs text-slate-500 dark:text-slate-400">
                         <span class="flex items-center gap-1.5">
                             <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
-                            Ledger Architecture Review
+                            Planned
                         </span>
-                        <span class="font-arabic font-semibold text-purple-500">قيد البحث</span>
+                        <span class="font-arabic font-semibold text-purple-500">مخطط لها</span>
                     </div>
                 </div>
 
@@ -1551,9 +1429,9 @@
                     <div class="px-6 pb-6 pt-2 border-t border-slate-100 dark:border-slate-700/60 flex items-center justify-between text-xs text-slate-500 dark:text-slate-400">
                         <span class="flex items-center gap-1.5">
                             <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
-                            Algorithm Feasibility
+                            Planned
                         </span>
-                        <span class="font-arabic font-semibold text-cyan-500">قيد الدراسة</span>
+                        <span class="font-arabic font-semibold text-cyan-500">مخطط لها</span>
                     </div>
                 </div>
 
@@ -1566,12 +1444,12 @@
     <section id="experience" class="py-20 reveal-on-scroll">
         <div class="container mx-auto px-4">
             <div class="max-w-3xl mx-auto text-center mb-14">
-                <span class="text-xs uppercase tracking-widest font-bold text-primary dark:text-primary-light">Career Journey</span>
+                <span class="text-xs uppercase tracking-widest font-bold text-primary dark:text-primary-light">Experience</span>
                 <h2 class="text-3xl sm:text-4xl font-heading font-bold text-slate-900 dark:text-white mt-2">
-                    Professional Experience
+                    My Experience So Far
                 </h2>
                 <p class="text-slate-600 dark:text-slate-400 mt-2 text-sm sm:text-base">
-                    Leading engineering teams, establishing clean architecture patterns, and shipping mission-critical products.
+                    I have 1+ year of development experience, spent building real projects and learning by doing.
                 </p>
                 <div class="w-16 h-1 bg-gradient-to-r from-primary to-secondary mx-auto mt-4 rounded-full"></div>
             </div>
@@ -1580,89 +1458,88 @@
                 <!-- Timeline vertical line -->
                 <div class="absolute left-6 top-3 h-full w-0.5 bg-slate-200 dark:bg-slate-700"></div>
                 
-                <!-- Experience 1 -->
+                <!-- Experience: Odoo Technical Manager -->
                 <div class="ml-14 mb-12 relative glow-card">
-                    <div class="absolute -left-14 mt-1.5 w-8 h-8 rounded-full border-4 border-white dark:border-slate-900 bg-primary flex items-center justify-center shadow">
-                        <i class="fas fa-briefcase text-white text-xs"></i>
+                    <div class="absolute -left-14 mt-1.5 w-8 h-8 rounded-full border-4 border-white dark:border-slate-900 bg-purple-600 flex items-center justify-center shadow">
+                        <i class="fas fa-cubes text-white text-xs"></i>
                     </div>
-                    
                     <div class="bg-white dark:bg-slate-800 p-6 sm:p-7 rounded-2xl shadow-md border border-slate-200 dark:border-slate-700">
                         <div class="flex flex-wrap justify-between items-center gap-2 mb-3">
-                            <h3 class="text-xl font-bold font-heading text-slate-900 dark:text-white">Senior Software Engineer &amp; Architect</h3>
-                            <span class="px-3 py-1 bg-indigo-50 dark:bg-indigo-950/70 text-primary dark:text-primary-light border border-indigo-200 dark:border-indigo-800 rounded-full text-xs font-semibold">
-                                2023 - Present
+                            <h3 class="text-xl font-bold font-heading text-slate-900 dark:text-white">Technical Manager — Odoo 19</h3>
+                            <span class="px-3 py-1 bg-purple-50 dark:bg-purple-950/70 text-purple-700 dark:text-purple-300 border border-purple-200 dark:border-purple-800 rounded-full text-xs font-semibold">
+                                Present
                             </span>
                         </div>
-                        <h4 class="text-sm font-semibold text-slate-600 dark:text-slate-400 mb-3">Enterprise Web &amp; Mobile Systems</h4>
+                        <h4 class="text-sm font-semibold text-slate-600 dark:text-slate-400 mb-3">Odoo System &amp; Module Customization</h4>
                         <p class="text-slate-600 dark:text-slate-300 text-sm leading-relaxed mb-4">
-                            Spearheaded the technical architecture of high-demand platforms including <strong>رخصة عقار (Rokhsa Aqar)</strong>. 
-                            Instituted Clean Architecture guidelines, automated OTP two-factor verification, and designed PostgreSQL schemas for high transaction volume.
+                            I work on the Odoo 19 system as a technical manager. Together with a colleague, I customized
+                            the system for an automotive workshop and vehicle inspection &amp; maintenance facility,
+                            adapting modules and workflows so the system fits the way the business actually operates.
                         </p>
                         <ul class="text-xs text-slate-600 dark:text-slate-400 space-y-1.5">
                             <li class="flex items-center gap-2">
-                                <i class="fas fa-arrow-right text-primary text-[10px]"></i>
-                                <span>Established SOLID and Clean Architecture standards across Next.js and Laravel backends.</span>
+                                <i class="fas fa-arrow-right text-purple-600 text-[10px]"></i>
+                                <span>Customizing Odoo 19 modules for an automotive workshop and vehicle inspection &amp; maintenance facility, working with a colleague.</span>
                             </li>
                             <li class="flex items-center gap-2">
-                                <i class="fas fa-arrow-right text-primary text-[10px]"></i>
-                                <span>Reduced API latency by 35% through query optimization, indexing, and Redis caching.</span>
-                            </li>
-                            <li class="flex items-center gap-2">
-                                <i class="fas fa-arrow-right text-primary text-[10px]"></i>
-                                <span>Implemented secure JWT &amp; Sanctum authorization pipelines with granular RBAC scopes.</span>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-                
-                <!-- Experience 2 -->
-                <div class="ml-14 mb-12 relative glow-card">
-                    <div class="absolute -left-14 mt-1.5 w-8 h-8 rounded-full border-4 border-white dark:border-slate-900 bg-secondary flex items-center justify-center shadow">
-                        <i class="fas fa-code text-white text-xs"></i>
-                    </div>
-                    
-                    <div class="bg-white dark:bg-slate-800 p-6 sm:p-7 rounded-2xl shadow-md border border-slate-200 dark:border-slate-700">
-                        <div class="flex flex-wrap justify-between items-center gap-2 mb-3">
-                            <h3 class="text-xl font-bold font-heading text-slate-900 dark:text-white">Full-Stack Developer</h3>
-                            <span class="px-3 py-1 bg-sky-50 dark:bg-sky-950/70 text-secondary dark:text-secondary-light border border-sky-200 dark:border-sky-800 rounded-full text-xs font-semibold">
-                                2021 - 2023
-                            </span>
-                        </div>
-                        <h4 class="text-sm font-semibold text-slate-600 dark:text-slate-400 mb-3">Digital Solutions &amp; Platform Engineering</h4>
-                        <p class="text-slate-600 dark:text-slate-300 text-sm leading-relaxed mb-4">
-                            Developed end-to-end full-stack applications with Laravel, React, and Flutter. Built RESTful APIs, 
-                            integrated payment gateways, and crafted reactive user interfaces.
-                        </p>
-                        <ul class="text-xs text-slate-600 dark:text-slate-400 space-y-1.5">
-                            <li class="flex items-center gap-2">
-                                <i class="fas fa-arrow-right text-secondary text-[10px]"></i>
-                                <span>Engineered responsive client dashboards with state management and offline-first capabilities.</span>
-                            </li>
-                            <li class="flex items-center gap-2">
-                                <i class="fas fa-arrow-right text-secondary text-[10px]"></i>
-                                <span>Configured automated CI/CD deployment pipelines on Vercel and VPS cloud servers.</span>
+                                <i class="fas fa-arrow-right text-purple-600 text-[10px]"></i>
+                                <span>Technical follow-up of the system and its day-to-day needs.</span>
                             </li>
                         </ul>
                     </div>
                 </div>
 
-                <!-- Experience 3 -->
-                <div class="ml-14 relative glow-card">
-                    <div class="absolute -left-14 mt-1.5 w-8 h-8 rounded-full border-4 border-white dark:border-slate-900 bg-emerald-500 flex items-center justify-center shadow">
-                        <i class="fas fa-mobile-screen text-white text-xs"></i>
+                <!-- Experience 1 -->
+                <div class="ml-14 mb-12 relative glow-card">
+                    <div class="absolute -left-14 mt-1.5 w-8 h-8 rounded-full border-4 border-white dark:border-slate-900 bg-primary flex items-center justify-center shadow">
+                        <i class="fas fa-briefcase text-white text-xs"></i>
                     </div>
-                    
                     <div class="bg-white dark:bg-slate-800 p-6 sm:p-7 rounded-2xl shadow-md border border-slate-200 dark:border-slate-700">
                         <div class="flex flex-wrap justify-between items-center gap-2 mb-3">
-                            <h3 class="text-xl font-bold font-heading text-slate-900 dark:text-white">Mobile &amp; Web Engineer</h3>
-                            <span class="px-3 py-1 bg-emerald-50 dark:bg-emerald-950/70 text-emerald-600 dark:text-emerald-400 border border-emerald-200 dark:border-emerald-800 rounded-full text-xs font-semibold">
-                                2019 - 2021
+                            <h3 class="text-xl font-bold font-heading text-slate-900 dark:text-white">Full-Stack Developer</h3>
+                            <span class="px-3 py-1 bg-indigo-50 dark:bg-indigo-950/70 text-primary dark:text-primary-light border border-indigo-200 dark:border-indigo-800 rounded-full text-xs font-semibold">
+                                Present
                             </span>
                         </div>
-                        <h4 class="text-sm font-semibold text-slate-600 dark:text-slate-400 mb-3">Application Development</h4>
+                        <h4 class="text-sm font-semibold text-slate-600 dark:text-slate-400 mb-3">Building Real Projects (1+ Year of Experience)</h4>
                         <p class="text-slate-600 dark:text-slate-300 text-sm leading-relaxed mb-4">
-                            Delivered responsive web interfaces and mobile applications using Flutter and native Android SDKs. 
-                            Applied MVVM patterns to keep UI components decoupled from backend HTTP services.
+                            For the past year and more, I have been building and improving real projects:
+                            <strong>رخصة عقار (Rokhsa Aqar)</strong>, LaraFix, a laundry management system, and Khadah Edu.
+                            They are still in development, and each one teaches me something new about building web and mobile applications.
+                        </p>
+                        <ul class="text-xs text-slate-600 dark:text-slate-400 space-y-1.5">
+                            <li class="flex items-center gap-2">
+                                <i class="fas fa-arrow-right text-primary text-[10px]"></i>
+                                <span>Working with Next.js, Laravel, PostgreSQL, and Flutter.</span>
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i class="fas fa-arrow-right text-primary text-[10px]"></i>
+                                <span>Learning Clean Architecture and SOLID principles and applying them gradually.</span>
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <i class="fas fa-arrow-right text-primary text-[10px]"></i>
+                                <span>Improving my projects step by step instead of claiming they are finished.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Experience 2 -->
+                <div class="ml-14 relative glow-card">
+                    <div class="absolute -left-14 mt-1.5 w-8 h-8 rounded-full border-4 border-white dark:border-slate-900 bg-secondary flex items-center justify-center shadow">
+                        <i class="fas fa-graduation-cap text-white text-xs"></i>
+                    </div>
+                    <div class="bg-white dark:bg-slate-800 p-6 sm:p-7 rounded-2xl shadow-md border border-slate-200 dark:border-slate-700">
+                        <div class="flex flex-wrap justify-between items-center gap-2 mb-3">
+                            <h3 class="text-xl font-bold font-heading text-slate-900 dark:text-white">Continuous Learning</h3>
+                            <span class="px-3 py-1 bg-sky-50 dark:bg-sky-950/70 text-secondary dark:text-secondary-light border border-sky-200 dark:border-sky-800 rounded-full text-xs font-semibold">
+                                Present
+                            </span>
+                        </div>
+                        <h4 class="text-sm font-semibold text-slate-600 dark:text-slate-400 mb-3">Courses &amp; Self-Study</h4>
+                        <p class="text-slate-600 dark:text-slate-300 text-sm leading-relaxed mb-4">
+                            Alongside my projects, I keep studying to strengthen my foundations — including a Rust
+                            Programming specialization on Coursera and earlier courses related to AI tools, writing, and research.
                         </p>
                     </div>
                 </div>
@@ -1676,10 +1553,10 @@
             <div class="max-w-3xl mx-auto text-center mb-14">
                 <span class="text-xs uppercase tracking-widest font-bold text-primary dark:text-primary-light">Get In Touch</span>
                 <h2 class="text-3xl sm:text-4xl font-heading font-bold text-slate-900 dark:text-white mt-2">
-                    Let's Build Something Great Together
+                    Let's Connect
                 </h2>
                 <p class="text-slate-600 dark:text-slate-400 mt-2 text-sm sm:text-base">
-                    Have a project in mind, need architecture consulting, or looking for a Senior Software Engineer? Reach out directly.
+                    I am open to junior / full-stack developer opportunities and collaboration. Feel free to reach out.
                 </p>
                 <div class="w-16 h-1 bg-gradient-to-r from-primary to-secondary mx-auto mt-4 rounded-full"></div>
             </div>
@@ -1705,9 +1582,9 @@
                         <div>
                             <label for="subject" class="block text-xs font-semibold text-slate-700 dark:text-slate-300 uppercase tracking-wider mb-1.5">Inquiry Type</label>
                             <select id="subject" name="subject" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-700/60 text-slate-900 dark:text-white focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition text-sm">
-                                <option value="featured-project">Discussion regarding "رخصة عقار" (Rokhsa Aqar)</option>
-                                <option value="architecture">Architecture Consulting &amp; Clean Code Review</option>
-                                <option value="job">Full-Stack / Senior Engineer Opportunity</option>
+                                <option value="project">Discussion about one of my projects</option>
+                                <option value="collaboration">Collaboration</option>
+                                <option value="job">Junior / Full-Stack Developer Opportunity</option>
                                 <option value="freelance">Custom Web or Mobile Application</option>
                                 <option value="other">Other Inquiry</option>
                             </select>
@@ -1715,7 +1592,7 @@
                         
                         <div>
                             <label for="message" class="block text-xs font-semibold text-slate-700 dark:text-slate-300 uppercase tracking-wider mb-1.5">Message</label>
-                            <textarea id="message" name="message" rows="4" placeholder="How can I help you architect your next application?" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-700/60 text-slate-900 dark:text-white focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition text-sm" required></textarea>
+                            <textarea id="message" name="message" rows="4" placeholder="Write your message here..." class="w-full px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-700/60 text-slate-900 dark:text-white focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition text-sm" required></textarea>
                         </div>
                         
                         <button type="submit" class="w-full py-3.5 px-6 rounded-xl bg-gradient-to-r from-primary to-indigo-600 hover:from-primary-dark hover:to-primary text-white font-semibold text-sm shadow-lg shadow-indigo-500/25 hover:shadow-indigo-500/40 transition flex items-center justify-center gap-2">
@@ -1794,10 +1671,10 @@
                     <div class="bg-gradient-to-r from-primary to-indigo-700 rounded-2xl p-6 text-white shadow-lg space-y-2">
                         <h4 class="font-bold font-heading text-base flex items-center gap-2">
                             <i class="fas fa-lightbulb"></i>
-                            Architecture Advisory
+                            Open to Opportunities
                         </h4>
                         <p class="text-xs text-indigo-100 leading-relaxed">
-                            Need help choosing between Clean Architecture, Modular Monoliths, or Microservices? Let's design a solid foundation for your platform.
+                            I am looking for a junior / full-stack role where I can contribute, learn from a team, and keep growing as a developer.
                         </p>
                     </div>
                 </div>
@@ -1817,7 +1694,7 @@
                         <span class="text-xl font-heading font-extrabold tracking-tight">
                             Jamal<span class="text-primary-light">.dev</span>
                         </span>
-                        <p class="text-xs text-slate-400">Architecture-Driven Full-Stack &amp; Mobile Engineering</p>
+                        <p class="text-xs text-slate-400">Full-Stack Developer — learning and building real projects</p>
                     </div>
                 </div>
                 
@@ -1835,7 +1712,7 @@
                         &copy; 2026 Jamal Sareea. All rights reserved.
                     </p>
                     <p class="text-[11px] text-slate-600 mt-0.5">
-                        Hosted on GitHub Pages • Production Certified
+                        Hosted on GitHub Pages
                     </p>
                 </div>
             </div>
